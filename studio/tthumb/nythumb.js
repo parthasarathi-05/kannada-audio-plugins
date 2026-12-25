@@ -26,5 +26,5 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#2a1000
 <div class="g"></div><div class="panel l"></div><div class="panel r"></div><div class="div"></div><div class="base"></div><div class="shade"></div>
 <div class="kn tag t1">ಗೌರಿ ಅಜ್ಜಿ</div><div class="kn tag t2">ಪಾರ್ಥಾ</div>
 <div class="top"><div class="kn title">${TT}</div><div class="kn sub">${SB}</div></div>
-<div class="bottom"><div class="kn pill">ಹೊಸ ವರ್ಷ 2027 · ಜನವರಿ 1 🎉</div><div class="kn brand">ಗೌರಿಯ ಅಡುಗೆ ಮನೆ</div><div class="en brand2">Gowri's Kitchen</div></div>`;
+<div class="bottom"><div class="kn pill">ಹೊಸ ವರ್ಷ 2027 · ಜನವರಿ 1 🎉</div><div class="en brand2" style="font-size:44px">Partha with Gowri's Kitchen</div><div class="kn brand" style="font-size:40px">ಅಜ್ಜಿಯ ಕಥೆ, ಮೊಮ್ಮಗನ ಪ್ರಪಂಚ ❤️</div></div>`;
 (async()=>{const br=await chromium.launch();const p=await br.newPage({viewport:{width:1080,height:1920}});await p.setContent(html);await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:out,type:'jpeg',quality:95});await br.close();})();

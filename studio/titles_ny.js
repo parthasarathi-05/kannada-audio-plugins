@@ -10,7 +10,7 @@ const css = `html{margin:0;background:transparent}body{margin:0;background:trans
 const big=(kn,en,sub)=>`<div class="wrap"><div class="band"><div class="kn sh" style="font-size:72px">${kn}</div><div class="en sh" style="font-size:44px">${en}</div>${sub?`<div class="kn sh sub" style="font-size:46px;margin-top:8px">${sub}</div>`:''}</div></div>`;
 const step=(kn,en)=>`<div class="wrap"><div class="band"><div class="kn sh" style="font-size:52px">${kn}</div><div class="en sh" style="font-size:32px">${en}</div></div></div>`;
 const pages = {
- end: big("ಗೌರಿಯ ಅಡುಗೆ ಮನೆ","Gowri's Kitchen","2027 ಹೊಸ ವರ್ಷದ ಶುಭಾಶಯಗಳು 🎉"),
+ end: big("Partha with Gowri's Kitchen","ಅಜ್ಜಿಯ ಕಥೆ, ಮೊಮ್ಮಗನ ಪ್ರಪಂಚ ❤️","2027 ಹೊಸ ವರ್ಷದ ಶುಭಾಶಯಗಳು 🎉"),
 };
 (async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1920}});
 for(const [k,h] of Object.entries(pages)){await p.setContent(`<style>${css}</style>${h}`);await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:`${out}/${k}.png`,omitBackground:true});}

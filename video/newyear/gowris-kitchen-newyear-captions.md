@@ -12,7 +12,7 @@
 ಕಳೆದ ವರ್ಷ ನಮ್ಮ ಜೊತೆ ಇದ್ದ 1000+ ಕುಟುಂಬಕ್ಕೆ ಧನ್ಯವಾದ 🙏 ಎಲ್ಲರಿಗೂ ಹೊಸ ವರ್ಷದ ಶುಭಾಶಯಗಳು! 🎉
 📌 ಸೇವ್ ಮಾಡಿ · ಶೇರ್ ಮಾಡಿ · 🔔 ಫಾಲೋ ಮಾಡಿ
 
-#GowrisKitchen #ಗೌರಿಯಅಡುಗೆಮನೆ #HappyNewYear #NewYear2027 #ಹೊಸವರ್ಷ #Ugadi #NewYearResolution #KannadaReels #KannadaComedy #Mandya #Malavalli #Karnataka
+#ParthaWithGowri #GowrisKitchen #AjjiAndPartha #HappyNewYear #NewYear2027 #ಹೊಸವರ್ಷ #Ugadi #NewYearResolution #KannadaReels #KannadaComedy #Mandya #Malavalli #Karnataka
 
 ## WhatsApp
 ಕ್ಯಾಲೆಂಡರ್ ಬದಲಾದ್ರೆ ಸಾಲದು, ನಾವೂ ಬದಲಾಗಬೇಕು! 🎉 ಎಲ್ಲರಿಗೂ ಹೊಸ ವರ್ಷದ ಶುಭಾಶಯಗಳು 💛 #GowrisKitchen

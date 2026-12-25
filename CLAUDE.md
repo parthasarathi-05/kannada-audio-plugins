@@ -1,4 +1,8 @@
-# Gowri's Kitchen | ಗೌರಿಯ ಅಡುಗೆ ಮನೆ: channel rules and pipeline
+# Partha with Gowri's Kitchen (ಗೌರಿಯ ಅಡುಗೆ ಮನೆ): channel rules and pipeline
+
+Brand (25 Dec, user): **Partha with Gowri's Kitchen**, tagline "ಅಜ್ಜಿಯ ಕಥೆ, ಮೊಮ್ಮಗನ ಪ್ರಪಂಚ ❤️".
+Use it on every end card and thumbnail (see studio/titles_ny.js and studio/tthumb/nythumb.js).
+Full plan from the user: docs/partha-with-gowris-kitchen-plan.md (30-day calendar, hooks, animation standard, hashtags).
 
 Instagram: partha_gowri_kitchen_malavalli (verified). Malavalli, Mandya. Kannada cartoon videos of
 Gowri Ajji and her grandson Partha (about 5). **Always reply to the user in Kannada.**
@@ -47,10 +51,16 @@ Gowri Ajji and her grandson Partha (about 5). **Always reply to the user in Kann
 - Sound effects: gentle laughter, footsteps, birds, where they fit the scene (ask for them in audio.ambience). Still no whoosh/pop SFX.
 - Emotional music: match the music to the story (comedy = light and playful, emotional = soft strings/flute, festival = bells/nadaswara, history = deep and grand).
 - Kannada subtitles: highlight the important words (yellow/gold colour on the key word in each line; extend templates/opsubs.js).
-- Food close-ups: show steam and texture (slow push-in, macro, warm light) in Wednesday food videos. Partha never near the fire.
+- Food close-ups: show steam and texture (slow push-in, macro, warm light) in food videos (Tue, Sat). Partha never near the fire.
 - Pause before the punchline: in comedy, leave about 0.5–1 s of silence or a reaction look before the funny line.
 - Small camera zoom: slow push-in on faces at emotional moments (no fast punch zooms).
-- Branded ending: the same ending every episode = Ajji's memorable line, then the follow request, then Partha's like/share/subscribe.
+- Branded ending (25 Dec, user chose option 3 = both combined), every episode:
+  1. Ajji's memorable line for the episode.
+  2. Ajji: "ಮಕ್ಕಳೇ, ಇವತ್ತಿನ ಕಥೆ ಇಷ್ಟ ಆಯ್ತಾ?"
+  3. Partha: "ಇಷ್ಟ ಆದ್ರೆ ನಮ್ಮ ಪೇಜ್ ಫಾಲೋ ಮಾಡಿ!"
+  4. Both: "ಮತ್ತೆ ಸಿಗೋಣ, ನಮಸ್ಕಾರ!"
+  5. Partha (last line): "ಲೈಕ್, ಶೇರ್, ಸಬ್‌ಸ್ಕ್ರೈಬ್ ಮಾಡಿ!"
+  End card: "Partha with Gowri's Kitchen" + "ಅಜ್ಜಿಯ ಕಥೆ, ಮೊಮ್ಮಗನ ಪ್ರಪಂಚ ❤️". (New Year video still has the older ending dialogue.)
   Plan: make one reusable ending clip (like opening/op1.mp4) with an end card.
 
 ## Reel timeline (25 Dec, from the user): ~40 s regular Reel
@@ -82,27 +92,44 @@ Act as a cinematic 3D animation director. For each topic, write a scene-by-scene
 Deliver the plan in chat (Kannada explanation, prompts in English inside code blocks), then build with Canva on a yes.
 
 ## Look per genre (25 Dec, user's "biggest recommendation"): don't make every video look the same
-- Stories (Mon moral / Thu history / Sun long): warm, magical lighting (golden glow, soft light rays, dust sparkles).
-- Comedy (Tue): faster reaction close-ups and playful sound effects (giggles, cartoon "boing", slide whistle, drum hit).
+- Stories (Wed story / Sun special): warm, magical lighting (golden glow, soft light rays, dust sparkles).
+- Comedy (Mon, Thu): faster reaction close-ups and playful sound effects (giggles, cartoon "boing", slide whistle, drum hit).
   This OVERRIDES the calm-style rule for comedy only; keep the pause before the punchline. Other genres stay calm.
-- Food (Wed): beautiful macro close-ups, realistic steam and texture, slow push-ins, sizzle/pour sounds.
+- Food (Tue, Sat): beautiful macro close-ups, realistic steam and texture, slow push-ins, sizzle/pour sounds.
 - Emotional (Fri): slow camera movement, soft music (flute/strings/veena), gentle push-ins on faces.
-- Culture (Sat): bright natural daylight, rich colours of the place, folk instruments.
+- Culture (calendar culture days): bright natural daylight, rich colours of the place, folk instruments.
 
-## Weekly Instagram plan
-| Day | Content |
-|---|---|
-| Monday | Moral story |
-| Tuesday | Ajji and Partha comedy |
-| Wednesday | Traditional food |
-| Thursday | Historical or religious story (no deity figures on screen) |
-| Friday | Emotional story |
-| Saturday | Karnataka culture |
-| Sunday | Special long story |
+## Weekly Instagram plan (25 Dec: user said "pick the best"; chosen = the new plan, 40% comedy / 30% story / 30% food)
+| Day | Content | Look |
+|---|---|---|
+| Monday | Comedy: Ajji and Partha funny conversation | comedy |
+| Tuesday | Food: traditional Karnataka recipe | food |
+| Wednesday | Story: moral story or childhood memory | story |
+| Thursday | Comedy: Partha's funny questions | comedy |
+| Friday | Emotional story: family love | emotional |
+| Saturday | Food special: ragi mudde, village curry, local food | food |
+| Sunday | Special episode: longer story, comedy or weekly special | story |
+- Post the main Reel at about 6:30 PM IST; test for two weeks, then adjust from Instagram Insights (watch time, shares, saves, follows).
+- Festivals replace that day's topic (New Year 31 Dec / 1 Jan and Sankranti 15 Jan videos are already made); the skipped topic moves to the next free day.
+- Daily reminders (user asked): a scheduled task reminds the user each morning of the day's topic and again before 6:30 PM to post.
+
+## 30-day calendar (Day 1 = 26 Dec 2026, Day 30 = 24 Jan 2027)
+1 Meet Gowri Ajji and Partha (intro) · 2 "ಅಜ್ಜಿ, ನಿನಗೆ ಮೊಬೈಲ್ ಬಳಸೋಕೆ ಬರುತ್ತಾ?" · 3 Ragi mudde · 4 Partha's strange question ·
+5 Ajji's childhood memory · 6 Village-style botti gojju · 7 Story about kindness · 8 "ಅಜ್ಜಿ, ನೀನು ಚಿಕ್ಕವಳಿದ್ದಾಗ Instagram ಇತ್ತಾ?" ·
+9 Village meal · 10 True friendship · 11 Partha teaches Ajji cooking · 12 A mother's love · 13 Ajji's chicken curry ·
+14 Funny episode · 15 Old days life (culture) · 16 Partha wants to cook alone · 17 Krishna story · 18 Village snack ·
+19 Grandmother-grandchild story · 20 Innocent question · 21 Secret of Ajji's cooking · 22 "ಅಜ್ಜಿ, ನೀನು ಯಾಕೆ ಕೋಪ ಮಾಡಿಕೊಳ್ಳುತ್ತೀಯಾ?" ·
+23 Ramayana story · 24 Village chicken recipe · 25 Partha's surprise for Ajji · 26 Old festival memories · 27 Funny argument ·
+28 Importance of family · 29 Ajji's special recipe · 30 Month-end special.
+- Rules still apply: chicken days = Ajji cooks, Partha never near raw meat or fire. Krishna/Ramayana = tell the story
+  (folklore said as "ಅಂತಾರೆ"), but no deity figures or idols on screen; show places, objects, nature, the two listening.
+- "Partha wants to cook alone" / "teaches Ajji": keep him away from the stove (mixing, washing, serving cold things).
 
 ## Canva create-video settings
 - engine h3max, 9:16, 768p, blueprint "generic", 15 s per part (4 parts ≈ 59 s).
 - References: duo = canva asset MAHcOmtCGwg (presenter), partha = MAHcOv8ohoY (detail).
+- Continuity (25 Dec, user): every shot of an episode in ONE place. Add a role "scene" reference and put it in every shot's reference_ids.
+  Default set = the opening's pavilion veranda, canva asset MAHeu-g6eQE (a frame of opening/op1.mp4). Say "No rangoli, no garlands" unless the episode needs them in every shot.
 - Dialogue <= 3 words/second. One job at a time. model_info {"model": <model id>}.
 - Ajji off-screen narration over B-roll works with audio.mode "on-camera" (state "off-screen" in action).
 - Pure B-roll parts: audio.mode "voice-over", no references.
