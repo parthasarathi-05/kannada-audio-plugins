@@ -25,3 +25,4 @@ video/_toolkit/
 !video/characters/*.png
 !video/growth/sfx/*.wav
 !video/opening/op1.mp4
+studio/refs/
