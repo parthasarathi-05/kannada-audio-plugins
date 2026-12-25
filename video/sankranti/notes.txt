@@ -1,0 +1,1 @@
+plan in chat 25 Dec; parts: hook(4s) + op1(8s) + s1/s2/s3 (15s each); kicchu fire-jump skipped (animal welfare)

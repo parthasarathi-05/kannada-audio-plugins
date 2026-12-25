@@ -1,0 +1,27 @@
+# Rendered/generated media (build output) - kept on disk, not in git
+*.mp4
+*.mov
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.wav
+*.mp3
+*.m4a
+*.zip
+*.log
+*.mbtree
+*.log.temp
+__pycache__/
+*.pyc
+node_modules/
+.env*
+*.pem
+*.key
+# Duplicate of this repo's files made for the Drive backup
+video/_toolkit/
+# Inputs we do want to keep
+!video/characters/*.jpg
+!video/characters/*.png
+!video/growth/sfx/*.wav
+!video/opening/op1.mp4

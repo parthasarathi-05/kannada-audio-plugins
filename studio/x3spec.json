@@ -1,0 +1,147 @@
+{
+ "video_title": "Gowris Kitchen Rayara Kathe 2 X4 - Munro Comes to the Matha",
+ "user_intent": "Part 2 extension of the Raghavendra Swamy story; X4 British officer Thomas Munro comes to take the matha land and removes his hat and boots",
+ "model_info": {
+  "model": "claude-opus-5-5"
+ },
+ "production_spec": {
+  "schema_version": 1,
+  "blueprint": {
+   "id": "generic",
+   "selection_reason": "Animated Kannada family storytelling with on-camera dialogue and a storybook flashback; no named template fits."
+  },
+  "brief": {
+   "objective": "Story 2 of part 2: Ajji tells Partha that long ago a British officer named Thomas Munro came to take the matha's land; a flashback shows the officer respectfully removing his hat and boots at the matha entrance; Ajji says he removed his hat and boots and went into the matha; Partha asks what happened next.",
+   "audience": "Kannada-speaking families from Mandya and Mysuru on Instagram and YouTube.",
+   "placement": "Instagram Reels and YouTube Shorts, vertical, sound on.",
+   "subject": "Fictional cartoon characters Gowri Ajji and Partha at the home puja corner; a respectful storybook flashback of a British officer of around 1800 at an old South Indian matha entrance.",
+   "verified_claims": [
+    "In the well-known account, Sir Thomas Munro, as Collector of Bellary around 1800, came to Mantralaya about resuming the matha's lands and removed his hat and shoes before entering."
+   ],
+   "call_to_action": "none"
+  },
+  "output": {
+   "engine": "h3max",
+   "aspect_ratio": "9:16",
+   "duration_seconds": 15,
+   "resolution": "768p"
+  },
+  "visual_direction": {
+   "concept": "A foreign officer arrives on business and turns respectful.",
+   "setting": "Present: home puja corner of an old village house near Malavalli with lit brass lamps, marigolds, woven mat, dusk window. Flashback: the stone entrance of an old South Indian matha long ago, a carved wooden door, stone steps, a tulasi plant in front, river glimpse behind.",
+   "look": "Soft rounded 3D animated storybook style matching the reference; present in warm lamp glow; flashback with a gentle golden haze and soft vignette like an old storybook; vertical 9:16, faces in the upper half, bottom fifth kept simple for titles.",
+   "continuity": "Each shot shows only one of Ajji or Partha; never both, never a duplicate. Ajji: maroon saree, green blouse, silver bun, red kumkum, gold bangles. Partha: LIGHT BLUE half-sleeve shirt and navy shorts, never yellow. Flashback officer: tall British man around 1800, red coat with brass buttons, white trousers, black riding boots, black bicorne hat, short brown hair, calm respectful face; alone."
+  },
+  "storyboard": [
+   {
+    "id": "ajji_munro",
+    "start_ms": 0,
+    "end_ms": 5000,
+    "intention": "Introduce the officer.",
+    "framing": "Vertical single medium close-up of the one grandmother, Ajji, completely alone sitting by the puja corner, facing camera, storytelling; no other person visible.",
+    "action": "Ajji raises her eyebrows and speaks in a serious storytelling tone.",
+    "camera_movement": "Slow push-in.",
+    "lighting": "Warm lamp glow.",
+    "reference_ids": [
+     "duo"
+    ],
+    "dialogue": "ಬಹಳ ಹಿಂದೆ ಥಾಮಸ್ ಮನ್ರೋ ಅನ್ನೋ ಬ್ರಿಟಿಷ್ ಅಧಿಕಾರಿ, ಮಠದ ಜಮೀನು ತಗೊಳ್ಳೋಕೆ ಬಂದ.",
+    "transition": "cut"
+   },
+   {
+    "id": "hat_boots",
+    "start_ms": 5000,
+    "end_ms": 8500,
+    "intention": "Flashback of his respect.",
+    "framing": "Vertical medium shot of the officer alone at the matha's stone steps.",
+    "action": "The officer takes off his hat, holds it to his chest, then slips off his boots and leaves them on the step before entering barefoot.",
+    "camera_movement": "Slow push-in.",
+    "lighting": "Golden morning sun with a soft storybook haze.",
+    "reference_ids": [],
+    "dialogue": "",
+    "transition": "cut"
+   },
+   {
+    "id": "ajji_enter",
+    "start_ms": 8500,
+    "end_ms": 12500,
+    "intention": "Emphasise the respect.",
+    "framing": "Vertical single medium shot of the one grandmother, Ajji, completely alone by the puja corner, facing camera; no other person visible.",
+    "action": "Ajji mimes taking off a hat and nods approvingly.",
+    "camera_movement": "Locked-off.",
+    "lighting": "Warm lamp glow.",
+    "reference_ids": [
+     "duo"
+    ],
+    "dialogue": "ಅವನು ಟೋಪಿ, ಬೂಟು ಬಿಚ್ಚಿ ಮಠದ ಒಳಗೆ ಹೋದ.",
+    "transition": "cut"
+   },
+   {
+    "id": "partha_next",
+    "start_ms": 12500,
+    "end_ms": 15000,
+    "intention": "Curiosity.",
+    "framing": "Vertical single medium close-up of the one boy, Partha, completely alone sitting on the mat, facing camera; no other person visible.",
+    "action": "Partha leans forward eagerly.",
+    "camera_movement": "Locked-off.",
+    "lighting": "Warm lamp glow.",
+    "reference_ids": [
+     "duo",
+     "partha"
+    ],
+    "dialogue": "ಆಮೇಲೆ ಏನಾಯ್ತು ಅಜ್ಜಿ?",
+    "transition": "cut"
+   }
+  ],
+  "reference_images": [
+   {
+    "id": "duo",
+    "role": "presenter",
+    "subject_kind": "fictional",
+    "description": "Cartoon reference of Gowri Ajji and little Partha.",
+    "preserve_details": [
+     "Gowri Ajji: silver hair bun, red kumkum dot, maroon saree with green blouse, gold bangles, kind round face",
+     "Partha: light blue half-sleeve shirt, navy shorts",
+     "Soft rounded 3D animated storybook style"
+    ],
+    "source": {
+     "kind": "canva_asset",
+     "asset_id": "MAHcOmtCGwg"
+    }
+   },
+   {
+    "id": "partha",
+    "role": "detail",
+    "subject_kind": "fictional",
+    "description": "Face reference for little Partha, about five years old.",
+    "preserve_details": [
+     "Short black hair, round cheerful face, big dark eyes",
+     "LIGHT BLUE half-sleeve shirt and navy shorts, never yellow"
+    ],
+    "source": {
+     "kind": "canva_asset",
+     "asset_id": "MAHcOv8ohoY"
+    }
+   }
+  ],
+  "audio": {
+   "mode": "on-camera",
+   "language": "Kannada",
+   "accent": "Pure native Kannada of Mandya and Mysuru villages; no Hindi or North Indian accent at all",
+   "voice_direction": "Same voices: warm storyteller grandmother and bright five-year-old boy. Speak slowly and very clearly in Mandya Kannada. Full vowels at word ends, hold double consonants. Thomas Manro, British adhikaari, mathada jameenu, topi boottu bichchi clear. No Hindi tone, no sing-song.",
+   "music": "Gentle original instrumental, soft flute and veena with a light measured march feel for the officer, kept low under the speech; no singing.",
+   "ambience": "Evening crickets; in the flashback birds and distant river."
+  },
+  "constraints": [
+   "Each shot shows only one of Ajji or Partha; never both; exactly one Ajji and one Partha in the film.",
+   "Each spoken line is spoken entirely within its own shot; the speaker on screen is the one talking.",
+   "Partha always wears the light blue shirt and navy shorts.",
+   "Speech must be the exact Kannada lines, clear and conversational, no chanting.",
+   "The officer is shown respectfully; no weapons, no conflict.",
+   "No captions, subtitles, titles, signs, logos or lettering anywhere."
+  ],
+  "assumptions": [
+   "The officer is an artistic storybook depiction, not a portrait."
+  ]
+ }
+}

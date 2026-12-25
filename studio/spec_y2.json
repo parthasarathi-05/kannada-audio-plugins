@@ -1,0 +1,145 @@
+{
+ "video_title": "Rayara Kathe 3 Y2 - No Rain in Thanjavur",
+ "model_info": {
+  "model": "claude-opus-5-5"
+ },
+ "production_spec": {
+  "schema_version": 1,
+  "blueprint": {
+   "id": "generic",
+   "selection_reason": "Animated Kannada family storytelling with on-camera dialogue and a storybook flashback; no named template fits."
+  },
+  "brief": {
+   "objective": "Story 1 of part 3: Ajji says that in a town called Thanjavur it did not rain for many years; flashback of dry cracked fields; the king called Rayaru and begged him to save them; Partha asks what Rayaru did.",
+   "audience": "Kannada-speaking families from Mandya and Mysuru on Instagram and YouTube.",
+   "placement": "Instagram Reels and YouTube Shorts, vertical, sound on.",
+   "subject": "Fictional cartoon characters Gowri Ajji and Partha at the home puja corner of an old Karnataka village house, with storybook flashbacks showing only places and objects.",
+   "verified_claims": [],
+   "call_to_action": "none"
+  },
+  "output": {
+   "engine": "h3max",
+   "aspect_ratio": "9:16",
+   "duration_seconds": 15,
+   "resolution": "768p"
+  },
+  "visual_direction": {
+   "concept": "Grandma's devotional story time at dusk, with storybook flashbacks.",
+   "setting": "Present: home puja corner of an old village house near Malavalli, Mandya: lit brass oil lamps, marigold and jasmine, tulasi, a small plain silver Brindavana-shaped shrine model (no pictures, no idols, no writing); red-oxide floor, whitewashed wall, dusk window, woven mat. Flashbacks: places and objects of long ago, no people.",
+   "look": "Soft rounded 3D animated storybook style matching the reference; present in warm lamp glow; flashbacks with a gentle storybook haze and soft vignette; vertical 9:16, faces in the upper half, bottom fifth kept simple for titles.",
+   "continuity": "Each shot shows only one of Ajji or Partha; never both, never a duplicate. Ajji: maroon saree, green blouse, silver bun, red kumkum, gold bangles, no glasses, sitting on the mat. Partha: LIGHT BLUE half-sleeve button shirt and navy shorts, never yellow. Flashbacks contain no people at all."
+  },
+  "storyboard": [
+   {
+    "id": "ajji_a",
+    "start_ms": 0,
+    "end_ms": 5000,
+    "intention": "Narration.",
+    "framing": "Vertical single medium close-up of the one grandmother, Ajji, completely alone sitting by the puja corner, facing camera, storytelling; no other person visible.",
+    "action": "Ajji speaks sadly, shaking her head slowly.",
+    "camera_movement": "Slow push-in.",
+    "lighting": "Warm lamp glow.",
+    "reference_ids": [
+     "duo"
+    ],
+    "dialogue": "ತಂಜಾವೂರು ಅನ್ನೋ ಊರಲ್ಲಿ, ಬಹಳ ವರ್ಷ ಮಳೆನೇ ಬರಲಿಲ್ಲವಂತೆ.",
+    "transition": "cut"
+   },
+   {
+    "id": "flash",
+    "start_ms": 5000,
+    "end_ms": 8500,
+    "intention": "Story flashback.",
+    "framing": "Vertical wide shot of dry cracked paddy fields and an empty village tank under a harsh pale sky, old South Indian temple tower far away; no people.",
+    "action": "Dust blows over the cracked earth; a dry leaf tumbles.",
+    "camera_movement": "Slow push-in.",
+    "lighting": "Harsh hazy midday sun, muted dusty colours.",
+    "reference_ids": [],
+    "dialogue": "",
+    "transition": "cut"
+   },
+   {
+    "id": "ajji_b",
+    "start_ms": 8500,
+    "end_ms": 12500,
+    "intention": "Narration.",
+    "framing": "Vertical single medium shot of the one grandmother, Ajji, completely alone by the puja corner, facing camera; no other person visible.",
+    "action": "Ajji continues with expressive hands.",
+    "camera_movement": "Slow push-in.",
+    "lighting": "Warm lamp glow.",
+    "reference_ids": [
+     "duo"
+    ],
+    "dialogue": "ಅಲ್ಲಿನ ರಾಜ ರಾಯರನ್ನ ಕರೆಸಿ, ಕಾಪಾಡಿ ಅಂತ ಬೇಡಿಕೊಂಡ.",
+    "transition": "cut"
+   },
+   {
+    "id": "partha_r",
+    "start_ms": 12500,
+    "end_ms": 15000,
+    "intention": "Partha reacts.",
+    "framing": "Vertical single medium close-up of the one boy, Partha, completely alone sitting on the mat, facing camera; no other person visible.",
+    "action": "Partha listens wide-eyed, then asks curiously.",
+    "camera_movement": "Locked-off.",
+    "lighting": "Warm lamp glow.",
+    "reference_ids": [
+     "duo",
+     "partha"
+    ],
+    "dialogue": "ರಾಯರು ಏನು ಮಾಡಿದ್ರು?",
+    "transition": "cut"
+   }
+  ],
+  "reference_images": [
+   {
+    "id": "duo",
+    "role": "presenter",
+    "subject_kind": "fictional",
+    "description": "Cartoon reference of Gowri Ajji and little Partha.",
+    "preserve_details": [
+     "Gowri Ajji: silver hair bun, red kumkum dot, maroon saree with green blouse, gold bangles, kind round face",
+     "Partha: light blue half-sleeve shirt, navy shorts",
+     "Soft rounded 3D animated storybook style"
+    ],
+    "source": {
+     "kind": "canva_asset",
+     "asset_id": "MAHcOmtCGwg"
+    }
+   },
+   {
+    "id": "partha",
+    "role": "detail",
+    "subject_kind": "fictional",
+    "description": "Face reference for little Partha, about five years old.",
+    "preserve_details": [
+     "Short black hair, round cheerful face, big dark eyes",
+     "LIGHT BLUE half-sleeve shirt and navy shorts, never yellow"
+    ],
+    "source": {
+     "kind": "canva_asset",
+     "asset_id": "MAHcOv8ohoY"
+    }
+   }
+  ],
+  "audio": {
+   "mode": "on-camera",
+   "language": "Kannada",
+   "accent": "Pure native Kannada of Mandya and Mysuru villages; no Hindi or North Indian accent at all",
+   "voice_direction": "Same voices: warm storyteller grandmother and bright five-year-old boy. Speak slowly and very clearly in Mandya Kannada. Full vowels at word ends, hold double consonants. Tanjaavooru, male ne baralillavante, raayaranna karesi, kaapaadi clear. No Hindi tone, no sing-song.",
+   "music": "Gentle original devotional-feel instrumental, soft flute and veena, kept low under the speech; no singing.",
+   "ambience": "Evening crickets; in flashbacks, matching natural sounds."
+  },
+  "constraints": [
+   "Each shot shows only one of Ajji or Partha; never both; exactly one Ajji and one Partha in the film.",
+   "Each spoken line is spoken entirely within its own shot; the speaker on screen is the one talking.",
+   "Partha always wears the light blue shirt and navy shorts.",
+   "Speech must be the exact Kannada lines, clear and conversational, no chanting.",
+   "No captions, subtitles, titles, signs, logos or lettering anywhere.",
+   "Rayaru the saint is never shown; no deities, idols or pictures of deities.",
+   "Any child or person in flashbacks is never shown; flashbacks show only places and objects."
+  ],
+  "assumptions": [
+   "Flashbacks are artistic storybook depictions of devotional tradition, not historical records."
+  ]
+ }
+}

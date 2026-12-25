@@ -1,0 +1,138 @@
+# Gowri's Kitchen | ಗೌರಿಯ ಅಡುಗೆ ಮನೆ: channel rules and pipeline
+
+Instagram: partha_gowri_kitchen_malavalli (verified). Malavalli, Mandya. Kannada cartoon videos of
+Gowri Ajji and her grandson Partha (about 5). **Always reply to the user in Kannada.**
+
+## Standing rules (from the user)
+- Language: clear, natural, everyday Mandya Kannada. Never Hindi-sounding.
+- Titles and subtitles at the BOTTOM of the frame only.
+- Partha: LIGHT BLUE half-sleeve shirt, navy shorts. Ajji: maroon saree, green blouse, silver bun, red kumkum, gold bangles.
+- Ajji has NO GLASSES. Always zoom on her face to check (scripts/fz.sh). Canva often adds glasses in
+  close two-shots after a B-roll shot; drop or remake that shot.
+- People shots: exactly one Ajji and one Partha, together. B-roll without people is fine.
+- Partha never touches fire, hot vessels or raw meat.
+- Banned foods: no ginger, no lemon, no hesaru bele (green gram). No food hanging out of a mouth. Nobody eats on camera.
+- No idols, deity or holy figures (Christmas: show star/manger/animals only). No snow (it is Mandya).
+- Every video ends with Partha's like/share/subscribe line.
+- Every video gets a thumbnail, a hook overlay and a save overlay. Share file must be <= 20 MB.
+- Style (19 Dec): calm, smooth "build4" style (comedy exception: see Look per genre). No 2-second punch cuts, whoosh/pop SFX or pop-up words.
+  Use reference videos only as inspiration. User may ask for "a little speed": then apply 1.07x (setpts + atempo).
+- Facts: check them (web search). Tell folk stories as "ಅಂತಾರೆ" / "ಜನಪದ ಕಥೆ" when not certain.
+- Don't reuse other creators' watermarked images; make our own visuals.
+- I may approve and remake parts myself without asking.
+- Paste captions in chat inside code blocks (the user can't open .md files).
+- NEVER post or schedule without an explicit yes. Never share the user's email with outside services.
+- User declined the OpenAI key; "Canva voice is fine". Don't ask for that credential again.
+
+## Series settings (24 Dec, from the user)
+- Character consistency: same faces, clothes and hairstyles in every episode (always use the duo + partha refs).
+- Ajji voice: natural, affectionate Kannada grandmother voice. Partha: cute, energetic child voice.
+- Animation: natural lip-sync, eye movements and hand gestures (write these into every shot's action).
+- Subtitles: LARGE, clear Kannada text, burned in at the bottom (still keep the .srt files).
+- Background: soft cinematic music.
+- Duration: aim for 35–60 s for regular Reels (3–4 parts). Festival stories may run longer, but keep the share file ≤ 20 MB.
+- Ending: a memorable Ajji dialogue, then a follow request; Partha's like/share/subscribe line stays as the last line.
+
+## Signature opening (every episode, from the user)
+- Partha: "ಅಜ್ಜಿ, ಇವತ್ತು ಯಾವ ಕಥೆ ಹೇಳ್ತೀಯಾ?"
+- Gowri Ajji: "ಇವತ್ತು ಒಂದು ಅದ್ಭುತವಾದ ಕಥೆ ಹೇಳ್ತೀನಿ ಕಂದಾ!"
+- Partha: "ಹಾಗಾದ್ರೆ ಶುರು ಮಾಡು ಅಜ್ಜಿ!"
+- About 6 s. Keep the episode's hook overlay on top of it so the first second still says what the video is about.
+  DONE 24 Dec: opening/op1.mp4 (clean, 8 s, 768x1344; use as part 0 in edit.json: ["op1",[[0,8]],1])
+  and opening/signature-opening-1080x1920.mp4 (with subtitles). Veranda, morning, no festival decor.
+  Big Kannada subtitles: use templates/opsubs.js (Playwright, correct Kannada shaping); ffmpeg/libass breaks conjuncts.
+
+## Production touches (25 Dec, from the user: "use when needed")
+- Background blur: soft depth of field so attention stays on Ajji and Partha (write "shallow depth of field, background softly blurred" in framing/look).
+- Sound effects: gentle laughter, footsteps, birds, where they fit the scene (ask for them in audio.ambience). Still no whoosh/pop SFX.
+- Emotional music: match the music to the story (comedy = light and playful, emotional = soft strings/flute, festival = bells/nadaswara, history = deep and grand).
+- Kannada subtitles: highlight the important words (yellow/gold colour on the key word in each line; extend templates/opsubs.js).
+- Food close-ups: show steam and texture (slow push-in, macro, warm light) in Wednesday food videos. Partha never near the fire.
+- Pause before the punchline: in comedy, leave about 0.5–1 s of silence or a reaction look before the funny line.
+- Small camera zoom: slow push-in on faces at emotional moments (no fast punch zooms).
+- Branded ending: the same ending every episode = Ajji's memorable line, then the follow request, then Partha's like/share/subscribe.
+  Plan: make one reusable ending clip (like opening/op1.mp4) with an end card.
+
+## Reel timeline (25 Dec, from the user): ~40 s regular Reel
+| Time | Part |
+|---|---|
+| 00–03 s | Strong hook: a surprising line or question |
+| 03–10 s | Character interaction: Ajji and Partha talk |
+| 10–25 s | Main story: comedy, story or cooking |
+| 25–35 s | Emotional moment or punchline: the most memorable moment |
+| 35–40 s | Brand ending: Ajji's line, follow/share request, Partha's like/share/subscribe |
+- DECIDED (25 Dec, user): HOOK FIRST, THEN OPENING. Every Reel starts with a 2–3 s hook shot (a surprising
+  line or question from Ajji or Partha, with the hook overlay), then the signature opening clip (opening/op1.mp4)
+  covers the 03–10 s interaction slot. Generate the hook as the first shot of part 1, or as its own short clip.
+- Plan parts: hook + opening ≈ 10 s, story 15 s, punchline/emotion 10 s, ending 5 s ≈ 40 s.
+
+## Director brief (25 Dec, from the user): use for every new topic
+Act as a cinematic 3D animation director. For each topic, write a scene-by-scene production plan with:
+1. Exact Ajji + Partha reference characters (duo + partha refs, no glasses, light blue shirt).
+2. Hook within the first 2 s (then the signature opening).
+3. Cinematic angles, smooth purposeful camera moves (no unnecessary movement).
+4. Close-up reaction shots.
+5. Natural facial expressions, realistic body gestures, lip-sync, eye movement (no robotic movement, no frozen faces).
+6. Warm cinematic lighting, beautiful environments; every scene visually interesting.
+7. Realistic environmental sound suggestions + background music + SFX per scene.
+8. Natural, emotional, conversational Mandya Kannada dialogue.
+9. Smooth transitions (crossfade / match cut), no long boring intro.
+10. For each scene: a separate IMAGE PROMPT and a VIDEO MOTION PROMPT (English), plus dialogue, sound and timing.
+11. Premium, smooth, consistent animation; vertical 9:16.
+Deliver the plan in chat (Kannada explanation, prompts in English inside code blocks), then build with Canva on a yes.
+
+## Look per genre (25 Dec, user's "biggest recommendation"): don't make every video look the same
+- Stories (Mon moral / Thu history / Sun long): warm, magical lighting (golden glow, soft light rays, dust sparkles).
+- Comedy (Tue): faster reaction close-ups and playful sound effects (giggles, cartoon "boing", slide whistle, drum hit).
+  This OVERRIDES the calm-style rule for comedy only; keep the pause before the punchline. Other genres stay calm.
+- Food (Wed): beautiful macro close-ups, realistic steam and texture, slow push-ins, sizzle/pour sounds.
+- Emotional (Fri): slow camera movement, soft music (flute/strings/veena), gentle push-ins on faces.
+- Culture (Sat): bright natural daylight, rich colours of the place, folk instruments.
+
+## Weekly Instagram plan
+| Day | Content |
+|---|---|
+| Monday | Moral story |
+| Tuesday | Ajji and Partha comedy |
+| Wednesday | Traditional food |
+| Thursday | Historical or religious story (no deity figures on screen) |
+| Friday | Emotional story |
+| Saturday | Karnataka culture |
+| Sunday | Special long story |
+
+## Canva create-video settings
+- engine h3max, 9:16, 768p, blueprint "generic", 15 s per part (4 parts ≈ 59 s).
+- References: duo = canva asset MAHcOmtCGwg (presenter), partha = MAHcOv8ohoY (detail).
+- Dialogue <= 3 words/second. One job at a time. model_info {"model": <model id>}.
+- Ajji off-screen narration over B-roll works with audio.mode "on-camera" (state "off-screen" in action).
+- Pure B-roll parts: audio.mode "voice-over", no references.
+- Ajji voice ~190–240 Hz, Partha ~320–440 Hz (scripts/qcx.sh checks pitch per segment).
+- Always download with download_url (NOT preview_url, which is 366x640). Links expire in about 5 min;
+  re-poll status for a fresh one.
+- Example specs: specs/*.json (spec_wr1c.json is a good template).
+
+## Pipeline (folder per video under /home/user/kannada-audio-plugins/video/<dir>)
+1. Generate clips → <dir>/<name>.mp4 (768x1344).
+2. QC: `bash growth/qcx.sh <dir> <name> "file://$PWD/<dir>/<name>.mp4" "0.2-4.4 4.6-10.4"`,
+   `bash growth/fz.sh <dir> <name> t1 t2 t3 t4` → $S/fz_<name>.jpg, plus an hstack frame strip.
+3. edit.json: parts [[name,[[0,15.04]],1],...], titles [[key,part,0,start,dur],...], words [].
+   Part offsets = sum(prev durations) − 0.25·index (0.25 s crossfades).
+4. Titles: copy templates/titles_eu.js, replace the `pages` object, `node titles_x.js <dir>/titles`.
+5. Overlays: add hook_x/save_x to scripts/overlays.js, run `node overlays.js $S/ov`.
+6. Thumbnail: copy thumbs/euthumb.js, sed the pill text.
+7. make_srt.py → kn / en / kn-en SRTs.
+8. `bash growth/finish.sh <dir> <prefix> <titlesdir> hook_x save_x xthumb.js "<title>" "<sub>" <clip> <time> <cropY>`
+   (build4.py default, 2-pass 2450k). For > 60 s videos re-encode at 1600k to stay under 20 MB.
+   Never run two finish.sh for the same dir at once.
+   Big subtitles (Sankranti, 25 Dec): <dir>/lines.json [part,start,end,kn,keyword,en] → node templates/hlsubs.js lines.json subs →
+   overlay PNGs on -v2-1080x1920 → -v3, then 2-pass share (~2300k for ~57 s) + best with thumbnail. make_srt.py reads lines.json.
+   $S = studio/ in this repo (titles/thumb scripts, helpers; ov/ and renders there are git-ignored).
+
+## Connectors / plugins used
+- Canva (create-video, get-video-generation-status, upload/assets): main video generator.
+- Posty: social scheduling (only with explicit yes).
+- Web search for fact checks.
+
+## Milestones (for thank-you videos)
+- 19 Dec 2026: 1,001 followers, 151.2K views in 30 days, verified.
+- Instagram monetization: "Established presence" flag (Partner Monetization Policies); review allowed once / 90 days.
