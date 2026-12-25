@@ -111,7 +111,9 @@ Deliver the plan in chat (Kannada explanation, prompts in English inside code bl
 | Sunday | Special episode: longer story, comedy or weekly special | story |
 - Post the main Reel at about 6:30 PM IST; test for two weeks, then adjust from Instagram Insights (watch time, shares, saves, follows).
 - Festivals replace that day's topic (New Year 31 Dec / 1 Jan and Sankranti 15 Jan videos are already made); the skipped topic moves to the next free day.
-- Daily reminders (user asked): a scheduled task reminds the user each morning of the day's topic and again before 6:30 PM to post.
+- DAILY AUTO-BUILD (25 Dec, user: "make the daily video as per the plan even if I don't ask"): the 9:47 AM IST scheduled task builds
+  the next calendar video (folder video/dayNN) without asking, then sends it with captions. 5:47 PM task = posting reminder.
+  Still NEVER post or schedule without an explicit yes.
 
 ## 30-day calendar (Day 1 = 26 Dec 2026, Day 30 = 24 Jan 2027)
 1 Meet Gowri Ajji and Partha (intro) · 2 "ಅಜ್ಜಿ, ನಿನಗೆ ಮೊಬೈಲ್ ಬಳಸೋಕೆ ಬರುತ್ತಾ?" · 3 Ragi mudde · 4 Partha's strange question ·
