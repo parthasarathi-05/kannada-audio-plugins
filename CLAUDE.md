@@ -71,7 +71,10 @@ Gowri Ajji and her grandson Partha (about 5). **Always reply to the user in Kann
 | 10–25 s | Main story: comedy, story or cooking |
 | 25–35 s | Emotional moment or punchline: the most memorable moment |
 | 35–40 s | Brand ending: Ajji's line, follow/share request, Partha's like/share/subscribe |
-- DECIDED (25 Dec, user): HOOK FIRST, THEN OPENING. Every Reel starts with a 2–3 s hook shot (a surprising
+- CHANGED (25 Dec night, user): NO separate 5 s hook clip ("videos are not good because of the 1st 5 seconds").
+  Start with the signature opening (op1) with the hook overlay on top, then 2-3 info parts (15 s each) where Ajji
+  explains the real information from the topic/reference video, then end1. Build with growth/mkep2.sh (PARTS="p1 p2 p3").
+- (old, replaced) DECIDED (25 Dec, user): HOOK FIRST, THEN OPENING. Every Reel starts with a 2–3 s hook shot (a surprising
   line or question from Ajji or Partha, with the hook overlay), then the signature opening clip (opening/op1.mp4)
   covers the 03–10 s interaction slot. Generate the hook as the first shot of part 1, or as its own short clip.
 - Plan parts: hook + opening ≈ 10 s, story 15 s, punchline/emotion 10 s, ending 5 s ≈ 40 s.

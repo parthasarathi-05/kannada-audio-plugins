@@ -1,47 +1,67 @@
 1
-00:00:01,500 --> 00:00:04,800
-Ajji! A cat crossed our path! What will happen now?
-
-2
-00:00:04,900 --> 00:00:07,300
+00:00:00,150 --> 00:00:02,550
 Ajji, which story will you tell today?
 
-3
-00:00:07,450 --> 00:00:10,100
+2
+00:00:02,700 --> 00:00:05,350
 Today I'll tell you a wonderful story, dear!
 
-4
-00:00:10,250 --> 00:00:12,700
+3
+00:00:05,500 --> 00:00:07,950
 Then start, Ajji!
 
+4
+00:00:07,950 --> 00:00:11,150
+Ajji, is everything the elders say a superstition?
+
 5
-00:00:12,700 --> 00:00:16,900
-Nothing will happen, dear! The cat is just going its own way.
+00:00:11,350 --> 00:00:15,150
+No dear, many customs have a good reason behind them.
 
 6
-00:00:17,100 --> 00:00:19,900
-Then why shouldn't we cut nails in the evening?
+00:00:15,350 --> 00:00:19,650
+Don't jump out of bed; turn to your right and get up slowly, they say.
 
 7
-00:00:20,100 --> 00:00:24,400
-There was no electricity back then. They said you might cut your finger in the dark.
+00:00:19,850 --> 00:00:22,650
+Then you won't feel dizzy; it's good for the body.
 
 8
-00:00:24,600 --> 00:00:27,400
-Whatever you hear, always ask 'why?'!
+00:00:22,740 --> 00:00:26,940
+We burn dhoopa in the evening; the smoke drives away mosquitoes and insects.
 
 9
-00:00:27,290 --> 00:00:29,690
-Children, did you like today's story?
+00:00:27,140 --> 00:00:31,440
+They say no house should be built taller than the temple tower.
 
 10
-00:00:29,790 --> 00:00:32,190
-If you liked it, follow our page!
+00:00:31,640 --> 00:00:37,440
+People say the metal kalasha on top draws lightning to itself.
 
 11
-00:00:32,290 --> 00:00:34,690
-See you again, namaskara! 🙏
+00:00:37,530 --> 00:00:40,730
+And why shouldn't we sleep with our head to the north?
 
 12
-00:00:34,790 --> 00:00:38,090
+00:00:40,930 --> 00:00:45,730
+The earth has magnetic force; they say it gives you a headache.
+
+13
+00:00:45,930 --> 00:00:52,230
+Follow it knowing the reason, it's belief; follow it blindly, it's superstition!
+
+14
+00:00:52,120 --> 00:00:54,520
+Children, did you like today's story?
+
+15
+00:00:54,620 --> 00:00:57,020
+If you liked it, follow our page!
+
+16
+00:00:57,120 --> 00:00:59,520
+See you again, namaskara! 🙏
+
+17
+00:00:59,620 --> 00:01:02,920
 Like, share and subscribe!
