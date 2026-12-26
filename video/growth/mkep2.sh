@@ -1,15 +1,17 @@
 #!/bin/bash
 # Info-episode build (26 Dec, user: no 5 s hook clip; start with the signature opening, Ajji explains the info).
-# usage: PILL="..." PARTS="p1 p2 p3" [BR=1900k] mkep2.sh <dir> <key> "<thumb title>" "<thumb sub>" <thumbclip> <thumbtime>
+# 26 Dec (user chose option 3): first 5 s = a shot that starts like the reference video (our own visuals), clip r0.mp4, then op1.
+# usage: PILL="..." PARTS="p1 p2 p3" [PRE=r0] [BR=1800k] mkep2.sh <dir> <key> "<thumb title>" "<thumb sub>" <thumbclip> <thumbtime>
 # needs <dir>/<part>.mp4 (15 s each), <dir>/lines.json {"L":[[part,start,end,kn,key,en],...]} (O is computed here)
 V=/home/user/kannada-audio-plugins/video; S=/home/user/kannada-audio-plugins/studio; D=$V/$1; P=gowris-kitchen-$1
 cd $D || exit 1
 cp -n $V/opening/op1.mp4 $V/ending/end1.mp4 . 2>/dev/null; mkdir -p titles; cp -n $V/day01/titles/end.png titles/ 2>/dev/null
-rm -rf subs; python3 - "$PARTS" <<'PY'
+rm -rf subs; python3 - "$PARTS" "$PRE" <<'PY'
 import json,sys,subprocess
 parts=['op1']+sys.argv[1].split()+['end1']
 dur=lambda f:float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f+'.mp4']))
-E=[["op1",[[0,8.0]],1]]+[[p,[[0,min(15.04,dur(p))]],1] for p in parts[1:-1]]+[["end1",[[0,13.5]],1]]
+pre=[[sys.argv[2],[[0,min(5.0,dur(sys.argv[2]))]],1]] if sys.argv[2] else []
+E=pre+[["op1",[[0,8.0]],1]]+[[p,[[0,min(15.04,dur(p))]],1] for p in parts[1:-1]]+[["end1",[[0,13.5]],1]]
 O={};t=0
 for i,e in enumerate(E):
     O[e[0]]=round(t,2);t+=e[1][0][1]-0.25
@@ -29,7 +31,7 @@ for i,(p,a,b,*_) in enumerate(d['L']):
     ins+=['-i',f'subs/l{i:02d}.png'];f.append(f"[{cur}][{i+1}:v]overlay=enable='between(t,{O[p]+a:.2f},{O[p]+b:.2f})'[v{i}]");cur=f'v{i}'
 subprocess.run(['ffmpeg','-v','error','-y',*ins,'-filter_complex',';'.join(f),'-map',f'[{cur}]','-map','0:a','-c:v','libx264','-crf','16','-preset','medium','-c:a','copy',f'{P}-v3-1080x1920.mp4'],check=True)
 PY
-B=${BR:-1900k}
+B=${BR:-1800k}
 ffmpeg -v error -y -i $P-v3-1080x1920.mp4 -c:v libx264 -preset slow -b:v $B -pass 1 -passlogfile $S/xpass_$1 -pix_fmt yuv420p -an -f null /dev/null && ffmpeg -v error -y -i $P-v3-1080x1920.mp4 -c:v libx264 -preset slow -b:v $B -maxrate 3200k -bufsize 6400k -pass 2 -passlogfile $S/xpass_$1 -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart $P-v2-share.mp4
 ffmpeg -v error -y -i $P-v3-1080x1920.mp4 -i $P-thumbnail.jpg -map 0 -map 1 -c copy -disposition:v:1 attached_pic $P-v2-best.mp4
 L=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $P-v2-share.mp4)
