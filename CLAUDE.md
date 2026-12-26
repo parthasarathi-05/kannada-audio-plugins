@@ -4,6 +4,8 @@ Brand (25 Dec, user): **Partha with Gowri's Kitchen**, tagline "ಅಜ್ಜಿ�
 Use it on every end card and thumbnail (see studio/titles_ny.js and studio/tthumb/nythumb.js).
 Full plan from the user: docs/partha-with-gowris-kitchen-plan.md (30-day calendar, hooks, animation standard, hashtags).
 
+**STOPPED (26 Dec 2026, 15:31 UTC, user: "Stop all videos"): make NO new videos until the user asks again.** Morning auto-build task paused (trig_01LtW6s5umLAR4R2ayXvqrzk, enabled=false). Unfinished: day02 (only p1 made), ref02/04-11/17.
+
 Instagram: partha_gowri_kitchen_malavalli (verified). Malavalli, Mandya. Kannada cartoon videos of
 Gowri Ajji and her grandson Partha (about 5). **Always reply to the user in Kannada.**
 
