@@ -4,7 +4,7 @@ Brand (25 Dec, user): **Partha with Gowri's Kitchen**, tagline "ಅಜ್ಜಿ�
 Use it on every end card and thumbnail (see studio/titles_ny.js and studio/tthumb/nythumb.js).
 Full plan from the user: docs/partha-with-gowris-kitchen-plan.md (30-day calendar, hooks, animation standard, hashtags).
 
-**STOPPED (26 Dec 2026, user: "Stop all videos", then "Remind me on time to make video and upload on insta but don't do anything without my permission"):** make, edit, post or schedule NOTHING without the user's explicit yes. Scheduled tasks are reminders only: 9:47 AM IST = today's topic + ask to make it (trig_01LtW6s5umLAR4R2ayXvqrzk), 5:47 PM IST = upload reminder with caption (trig_019JibiyippFeimsRJ7RRmGq). The old DAILY AUTO-BUILD rule below is cancelled. Unfinished: day02 (only p1 made), ref02/04-11/17.
+**STOPPED (26 Dec 2026, user: "Stop all videos", then "Remind me on time to make video and upload on insta but don't do anything without my permission"):** make, edit, post or schedule NOTHING without the user's explicit yes. Scheduled tasks are reminders only: 9:47 AM IST = today's topic + ask to make it (trig_01LtW6s5umLAR4R2ayXvqrzk), 5:47 PM IST = upload reminder with caption (trig_019JibiyippFeimsRJ7RRmGq). The old DAILY AUTO-BUILD rule below is cancelled. Unfinished: ref02/04-11/17.
 
 Instagram: partha_gowri_kitchen_malavalli (verified). Malavalli, Mandya. Kannada cartoon videos of
 Gowri Ajji and her grandson Partha (about 5). **Always reply to the user in Kannada.**
