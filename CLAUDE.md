@@ -37,6 +37,15 @@ Gowri Ajji and her grandson Partha (about 5). **Always reply to the user in Kann
 - Recipe episodes (30 Dec, user): opening in Ajji's village kitchen, Partha asks "ಅಜ್ಜಿ, ಏನ್ ಅಡುಗೆ ಮಾಡ್ತಾ ಇದ್ದೀಯಾ?" and Ajji names the dish (not "ಯಾವ ಕಥೆ"). Ending clip also in the same kitchen, about the dish. Final video sped up 1.07x (setpts + atempo).
 - Voices: natural, unhurried, conversational Mandya Kannada; Ajji low, soft, mature (190–240 Hz); Partha a natural 5-year-old, not shrill. No announcer tone.
 
+## EVERY video (30 Dec, user: "ಆ ವೀಡಿಯೋಗೆ ಕೊಟ್ಟಿರೋ inputs ಎಲ್ಲಾ ವೀಡಿಯೋಗೂ follow ಮಾಡಲಿ, save ಮಾಡಿ ಇಟ್ಕೊ")
+Apply ALL rules in this file to every video, not only the one they were given for. Checklist:
+1. Opening: Partha's question matches the topic (recipe: "ಏನ್ ಅಡುಗೆ ಮಾಡ್ತಾ ಇದ್ದೀಯಾ?"; info: e.g. "ಅಜ್ಜಿ, ನಮ್ಮ ಹೃದಯ ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತೆ?"), Ajji answers about the topic.
+2. Opening and ending in the SAME place (default: the storage room of Ajji's village house with the blue wooden door, clay pots shelf and window; Canva keeps adding a lit stove in "kitchen" two-shots, so say "storage room, NO stove"); ending lines about the topic; no "ಮತ್ತೆ ಸಿಗೋಣ" (user dislikes it); Partha's like/share/subscribe last.
+3. Natural food B-roll, firewood stove/clay pots/grinding stone, natural voices (Ajji 190–240 Hz).
+4. No fire, flame or lit stove anywhere near or behind Partha (check a zoomed frame).
+5. Final video sped up 1.07x. Hook + save overlays, thumbnail, captions in chat, share file <= 20 MB.
+6. Reference videos: take the real information, check it (web search), say only what is true; no miracle health claims ("ಅಂತಾರೆ" for folk beliefs, "doctor ಹತ್ರ ಹೋಗಿ" for symptoms).
+
 ## Series settings (24 Dec, from the user)
 - Character consistency: same faces, clothes and hairstyles in every episode (always use the duo + partha refs).
 - Ajji voice: natural, affectionate Kannada grandmother voice. Partha: cute, energetic child voice.
