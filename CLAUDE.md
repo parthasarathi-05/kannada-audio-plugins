@@ -30,6 +30,12 @@ Gowri Ajji and her grandson Partha (about 5). **Always reply to the user in Kann
 - NEVER post or schedule without an explicit yes. Never share the user's email with outside services.
 - User declined the OpenAI key; "Canva voice is fine". Don't ask for that credential again.
 
+## Natural food + natural voice (30 Dec, user: "Make food natural and apply to upcoming videos voice also")
+- Food B-roll: photorealistic, natural-looking real food (true colours, real texture, real steam, natural daylight, real steel/clay vessels, home kitchen), not cartoon or glossy CGI. Characters stay 3D cartoon.
+- Recipes follow the user's reference video step by step (e.g. kobbari: reference VID_20261229 from @mandya_stylehub, our own visuals).
+- Cooking (30 Dec, user: "ಅಜ್ಜಿ ಸೌದೆ ಒಲೆ ಮತ್ತೆ ಮಣ್ಣಿನ ಪಾತ್ರೆಲಿ ಅಡುಗೆ ಮಾಡಲಿ, ಸ್ವಲ್ಪ ನ್ಯಾಚುರಲ್ ಆಗಿ"): Ajji cooks old village style: firewood stove (ಸೌದೆ ಒಲೆ), clay pots (ಮಣ್ಣಿನ ಪಾತ್ರೆ), grinding stone (ರುಬ್ಬೋ ಕಲ್ಲು), no gas stove, mixer or non-stick. Real hands of an elderly woman with green glass + gold bangles and a maroon saree edge.
+- Voices: natural, unhurried, conversational Mandya Kannada; Ajji low, soft, mature (190–240 Hz); Partha a natural 5-year-old, not shrill. No announcer tone.
+
 ## Series settings (24 Dec, from the user)
 - Character consistency: same faces, clothes and hairstyles in every episode (always use the duo + partha refs).
 - Ajji voice: natural, affectionate Kannada grandmother voice. Partha: cute, energetic child voice.
