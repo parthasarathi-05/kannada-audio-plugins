@@ -1,17 +1,18 @@
 #!/bin/bash
 # Info-episode build (26 Dec, user: no 5 s hook clip; start with the signature opening, Ajji explains the info).
 # 26 Dec (user chose option 3): first 5 s = a shot that starts like the reference video (our own visuals), clip r0.mp4, then op1.
+# NOOP=1 skips the signature opening (30 Dec, New Year: user said no entry scene).
 # usage: PILL="..." PARTS="p1 p2 p3" [PRE=r0] [BR=1800k] mkep2.sh <dir> <key> "<thumb title>" "<thumb sub>" <thumbclip> <thumbtime>
 # needs <dir>/<part>.mp4 (15 s each), <dir>/lines.json {"L":[[part,start,end,kn,key,en],...]} (O is computed here)
 V=/home/user/kannada-audio-plugins/video; S=/home/user/kannada-audio-plugins/studio; D=$V/$1; P=gowris-kitchen-$1
 cd $D || exit 1
 cp -n $V/opening/op1.mp4 $V/ending/end1.mp4 . 2>/dev/null; mkdir -p titles; cp -n $V/day01/titles/end.png titles/ 2>/dev/null
-rm -rf subs; python3 - "$PARTS" "$PRE" <<'PY'
-import json,sys,subprocess
+rm -rf subs; NOOP=$NOOP python3 - "$PARTS" "$PRE" <<'PY'
+import json,sys,subprocess,os
 parts=['op1']+sys.argv[1].split()+['end1']
 dur=lambda f:float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f+'.mp4']))
 pre=[[sys.argv[2],[[0,min(5.0,dur(sys.argv[2]))]],1]] if sys.argv[2] else []
-E=pre+[["op1",[[0,8.0]],1]]+[[p,[[0,min(15.04,dur(p))]],1] for p in parts[1:-1]]+[["end1",[[0,13.5]],1]]
+E=pre+([] if os.environ.get('NOOP') else [["op1",[[0,8.0]],1]])+[[p,[[0,min(15.04,dur(p))]],1] for p in parts[1:-1]]+[["end1",[[0,13.5]],1]]
 O={};t=0
 for i,e in enumerate(E):
     O[e[0]]=round(t,2);t+=e[1][0][1]-0.25
