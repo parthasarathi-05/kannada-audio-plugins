@@ -1,84 +1,104 @@
 1
-00:00:01,900 --> 00:00:04,600
-ಶತ್ರುವನ್ನ ಯಾಕೆ ಹೊಗಳಿದ್ರು ಗೊತ್ತಾ?
-Do you know why an enemy was praised?
+00:00:00,400 --> 00:00:03,290
+ಶತ್ರುವನ್ನ ಕೃಷ್ಣ ಯಾಕೆ ಹೊಗಳಿದ ಗೊತ್ತಾ?
+Do you know why Krishna praised the enemy?
 
 2
-00:00:04,900 --> 00:00:07,200
+00:00:04,690 --> 00:00:06,990
 ಅಜ್ಜಿ, ಇವತ್ತು ಯಾವ ಕಥೆ ಹೇಳ್ತೀಯಾ?
 Ajji, which story will you tell today?
 
 3
-00:00:07,300 --> 00:00:10,150
+00:00:07,090 --> 00:00:09,940
 ಇವತ್ತು ಅರ್ಜುನ, ಕರ್ಣನ ಕಥೆ ಹೇಳ್ತೀನಿ ಕಂದಾ!
 Today I'll tell you the story of Arjuna and Karna, dear!
 
 4
-00:00:10,250 --> 00:00:12,600
+00:00:10,040 --> 00:00:12,390
 ಹಾಗಾದ್ರೆ ಶುರು ಮಾಡು ಅಜ್ಜಿ!
 Then start, Ajji!
 
 5
-00:00:12,700 --> 00:00:16,400
+00:00:12,490 --> 00:00:16,190
 ಅಜ್ಜಿ, ಅರ್ಜುನ ಜಾಸ್ತಿ ಶಕ್ತಿವಂತನಾ, ಕರ್ಣನಾ?
 Ajji, who is stronger, Arjuna or Karna?
 
 6
-00:00:17,300 --> 00:00:21,100
+00:00:16,240 --> 00:00:19,620
 ಒಂದು ಕಥೆ ಕೇಳು. ಯುದ್ಧದಲ್ಲಿ ಇಬ್ಬರೂ ಎದುರಾದ್ರು.
 Listen to a story. In the war, the two faced each other.
 
 7
-00:00:21,600 --> 00:00:26,500
-ಅರ್ಜುನನ ಬಾಣ ಕರ್ಣನ ರಥಾನ ತುಂಬಾ ದೂರ ತಳ್ತು ಅಂತಾರೆ.
-They say Arjuna's arrow pushed Karna's chariot very far back.
+00:00:20,020 --> 00:00:22,320
+ಅರ್ಜುನನ ರಥಕ್ಕೆ ಕೃಷ್ಣ ಸಾರಥಿ.
+Krishna was the charioteer of Arjuna's chariot.
 
 8
-00:00:26,580 --> 00:00:31,680
-ಕರ್ಣನ ಬಾಣ ಅರ್ಜುನನ ರಥಾನ ಸ್ವಲ್ಪ ಮಾತ್ರ ಹಿಂದಕ್ಕೆ ತಳ್ತು.
-Karna's arrow pushed Arjuna's chariot back only a little.
+00:00:22,540 --> 00:00:24,740
+ಕರ್ಣನ ರಥಕ್ಕೆ ಶಲ್ಯ ಸಾರಥಿ.
+Shalya was the charioteer of Karna's chariot.
 
 9
-00:00:31,880 --> 00:00:35,880
-ಆದ್ರೂ ಸಾರಥಿ ಕೃಷ್ಣ ಕರ್ಣನನ್ನೇ ಹೊಗಳಿದ ಅಂತೆ.
-Still, the charioteer Krishna praised Karna, they say.
+00:00:25,010 --> 00:00:29,310
+ಅರ್ಜುನನ ಬಾಣಕ್ಕೆ ಕರ್ಣನ ರಥ ತುಂಬಾ ದೂರ ಹಿಂದಕ್ಕೆ ಹೋಯ್ತು.
+Arjuna's arrow sent Karna's chariot far back.
 
 10
-00:00:36,080 --> 00:00:41,280
-ಯಾಕಂದ್ರೆ ಅರ್ಜುನನ ರಥದ ಮೇಲೆ ಹನುಮಂತ, ಕೃಷ್ಣನ ಭಾರ ಇತ್ತು!
-Because Arjuna's chariot carried the weight of Hanuman and Krishna!
+00:00:29,810 --> 00:00:35,310
+ಕರ್ಣನ ಬಾಣಕ್ಕೆ ಅರ್ಜುನನ ರಥ ಸ್ವಲ್ಪ ಹೆಜ್ಜೆ ಮಾತ್ರ ಹಿಂದಕ್ಕೆ ಹೋಯ್ತು.
+Karna's arrow moved Arjuna's chariot back only a few steps.
 
 11
-00:00:41,370 --> 00:00:44,470
+00:00:35,500 --> 00:00:38,170
+ಆಗ ಕೃಷ್ಣ ಕರ್ಣನನ್ನೇ ಹೊಗಳಿದ ಅಂತಾರೆ.
+Then Krishna praised Karna, they say.
+
+12
+00:00:38,740 --> 00:00:43,740
+ಕೃಷ್ಣಾ, ನನ್ನ ಬಾಣಕ್ಕೆ ಕರ್ಣನ ರಥ ಬಹುದೂರ ಸರಿಯಿತು. ಆದರೂ ಅವನನ್ನೇಕೆ ಹೊಗಳುವೆ?
+Krishna, my arrow pushed Karna's chariot far. Why do you praise him?
+
+13
+00:00:44,000 --> 00:00:48,100
+ಪಾರ್ಥಾ, ನಿನ್ನ ರಥದಲ್ಲಿ ನಾನಿದ್ದೇನೆ, ಧ್ವಜದಲ್ಲಿ ಹನುಮನಿದ್ದಾನೆ.
+Partha, I am on your chariot, and Hanuman is on the flag.
+
+14
+00:00:48,370 --> 00:00:52,770
+ಆದರೂ ಕರ್ಣನ ಬಾಣ ಈ ರಥವನ್ನು ಹಿಂದೆ ಸರಿಸಿತು. ಅವನು ನಿಜವಾದ ವೀರ!
+Still Karna's arrow pushed this chariot back. He is a true hero!
+
+15
+00:00:53,060 --> 00:00:56,100
 ಹಾಗಾದ್ರೆ ಕರ್ಣ ತುಂಬಾ ಬಲಶಾಲಿ!
 Then Karna was very strong!
 
-12
-00:00:44,970 --> 00:00:49,670
+16
+00:00:56,100 --> 00:01:00,360
 ಹೌದು ಕಂದಾ, ಎದುರಾಳಿಯ ಶಕ್ತಿನೂ ಗೌರವಿಸಬೇಕು.
 Yes, dear, we must respect the opponent's strength too.
 
-13
-00:00:50,170 --> 00:00:55,170
+17
+00:01:00,360 --> 00:01:04,610
 ಗೆದ್ದಾಗ ಜಂಬ ಬೇಡ, ಎದುರಾಳಿಗೂ ಮರ್ಯಾದೆ ಕೊಡು!
 When you win, no pride; give respect to your opponent too!
 
-14
-00:00:56,060 --> 00:00:58,860
+18
+00:01:04,470 --> 00:01:07,270
 ಮಕ್ಕಳೇ, ಇವತ್ತಿನ ಕಥೆ ಇಷ್ಟ ಆಯ್ತಾ?
 Kids, did you like today's story?
 
-15
-00:00:58,960 --> 00:01:01,560
+19
+00:01:07,370 --> 00:01:09,970
 ಇಷ್ಟ ಆದ್ರೆ ನಮ್ಮ ಪೇಜ್ ಫಾಲೋ ಮಾಡಿ!
 If you liked it, follow our page!
 
-16
-00:01:01,860 --> 00:01:04,860
+20
+00:01:10,270 --> 00:01:13,270
 ಯಾರು ಶಕ್ತಿವಂತ ಅಂತ ಕಮೆಂಟ್ ಮಾಡಿ.
 Comment who you think is stronger.
 
-17
-00:01:04,960 --> 00:01:07,560
+21
+00:01:13,370 --> 00:01:15,970
 ಲೈಕ್, ಶೇರ್, ಸಬ್‌ಸ್ಕ್ರೈಬ್ ಮಾಡಿ!
 Like, share, subscribe!
