@@ -19,6 +19,7 @@ Gowri Ajji and her grandson Partha (about 5). **Always reply to the user in Kann
 - Partha never touches fire, hot vessels or raw meat.
 - Banned foods: no ginger, no lemon, no hesaru bele (green gram). No food hanging out of a mouth. Nobody eats on camera.
 - No idols, deity or holy figures (Christmas: show star/manger/animals only). No snow (it is Mandya).
+  EXCEPTION (30 Dec, user, Karna-Arjuna ref15: "Krishna, Partha and Karna jothe yudha boomi eg irutho age natural agi irbeku"): in epic stories (Mahabharata/Ramayana) show the story characters (Krishna as charioteer, Arjuna, Karna) as natural human characters in a realistic setting; no idols/temple images, no blood.
 - Every video ends with Partha's like/share/subscribe line.
 - Every video gets a thumbnail, a hook overlay and a save overlay. Share file must be <= 20 MB.
 - Style (19 Dec): calm, smooth "build4" style (comedy exception: see Look per genre). No 2-second punch cuts, whoosh/pop SFX or pop-up words.
