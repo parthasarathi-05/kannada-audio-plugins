@@ -41,7 +41,8 @@ Gowri Ajji and her grandson Partha (about 5). **Always reply to the user in Kann
 
 ## Signature opening (every episode, from the user)
 - Partha: "ಅಜ್ಜಿ, ಇವತ್ತು ಯಾವ ಕಥೆ ಹೇಳ್ತೀಯಾ?"
-- Gowri Ajji: "ಇವತ್ತು ಒಂದು ಅದ್ಭುತವಾದ ಕಥೆ ಹೇಳ್ತೀನಿ ಕಂದಾ!"
+- Gowri Ajji: answer about THAT episode's topic (30 Dec, user: not "ಅದ್ಭುತವಾದ ಕಥೆ" every time), e.g. Day 5 "ಇವತ್ತು ನನ್ನ ಬಾಲ್ಯದ ನೆನಪು ಹೇಳ್ತೀನಿ ಕಂದಾ!".
+  So make a NEW 8 s opening clip per episode (<dir>/op1.mp4, same pavilion/refs; spec like day05) and change the op1 line in lines.json. opening/op1.mp4 is only a fallback.
 - Partha: "ಹಾಗಾದ್ರೆ ಶುರು ಮಾಡು ಅಜ್ಜಿ!"
 - About 6 s. Keep the episode's hook overlay on top of it so the first second still says what the video is about.
   DONE 24 Dec: opening/op1.mp4 (clean, 8 s, 768x1344; use as part 0 in edit.json: ["op1",[[0,8]],1])
