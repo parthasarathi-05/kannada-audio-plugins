@@ -144,7 +144,7 @@ Deliver the plan in chat (Kannada explanation, prompts in English inside code bl
 - Dialogue <= 3 words/second. One job at a time. model_info {"model": <model id>}.
 - Ajji off-screen narration over B-roll works with audio.mode "on-camera" (state "off-screen" in action).
 - Pure B-roll parts: audio.mode "voice-over", no references.
-- Ajji voice ~190–240 Hz, Partha ~320–440 Hz (scripts/qcx.sh checks pitch per segment).
+- Ajji voice ~190–240 Hz (30 Dec: words like "lively/energetic/excited" in Ajji's voice_direction made Canva use a high child-like voice the user rejected; keep energy in the visuals and describe her voice as "natural, affectionate 70-year-old grandmother, warm mature female voice, low and soft, never squeaky"), Partha ~320–440 Hz (scripts/qcx.sh checks pitch per segment).
 - Always download with download_url (NOT preview_url, which is 366x640). Links expire in about 5 min;
   re-poll status for a fresh one.
 - Example specs: specs/*.json (spec_wr1c.json is a good template).
