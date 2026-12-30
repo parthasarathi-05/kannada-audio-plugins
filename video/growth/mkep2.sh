@@ -12,7 +12,7 @@ import json,sys,subprocess,os
 parts=['op1']+sys.argv[1].split()+['end1']
 dur=lambda f:float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f+'.mp4']))
 pre=[[sys.argv[2],[[0,min(5.0,dur(sys.argv[2]))]],1]] if sys.argv[2] else []
-E=pre+([] if os.environ.get('NOOP') else [["op1",[[0,8.0]],1]])+[[p,[[0,min(15.04,dur(p))]],1] for p in parts[1:-1]]+[["end1",[[0,13.5]],1]]
+E=pre+([] if os.environ.get('NOOP') else [["op1",[[0,min(8.0,dur("op1"))]],1]])+[[p,[[0,min(15.04,dur(p))]],1] for p in parts[1:-1]]+[["end1",[[0,min(13.5,dur("end1"))]],1]]
 O={};t=0
 for i,e in enumerate(E):
     O[e[0]]=round(t,2);t+=e[1][0][1]-0.25
