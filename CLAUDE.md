@@ -46,6 +46,9 @@ Apply ALL rules in this file to every video, not only the one they were given fo
 4. No fire, flame or lit stove anywhere near or behind Partha (check a zoomed frame).
 5. Final video at normal 1.0x speed, NO speed-up (30 Dec, user: "Speed 1.0x irli" → "All video"). Hook + save overlays, thumbnail, captions in chat, share file <= 20 MB.
 6. Reference videos: take the real information, check it (web search), say only what is true; no miracle health claims ("ಅಂತಾರೆ" for folk beliefs, "doctor ಹತ್ರ ಹೋಗಿ" for symptoms).
+7. Pacing (30 Dec, user: "ಸ್ವಲ್ಪ ವೀಡಿಯೋ ಸ್ಪೀಡ್ ಆಗಲಿ, ಅನ್ವಾಂಟೆಡ್ ಸೀನ್ಸ್ ಕಟ್ ಮಾಡಲಿ, ಸ್ಟೋರಿ/ಇನ್ಫಾರ್ಮೇಷನ್ ಇನ್ಡೆಪ್ತ್ ಆಗಿರಲಿ, ಲ್ಯಾಗ್ ಟ್ರಿಮ್ ಮಾಡಿ"): no lag. Before building, cut long pauses and dead tails with `python3 studio/tighten.py <dir> <clips...>` (keeps 1.0x speech, remaps lines.json, originals in <dir>/full/), and drop shots that add nothing; keep every story/information line in depth.
+8. Epic stories with story characters on the thumbnail: use studio/tthumb/epthumb_notag.js (no "ಗೌರಿ ಅಜ್ಜಿ/ಪಾರ್ಥಾ" labels on Krishna/Arjuna).
+9. Story briefs from the user (e.g. video/kva/brief.md): follow the brief's story beats and exact narration, but Ajji tells the story to Partha (30 Dec, user: "Kathe na ajji partha ge elbeku"): Ajji-Partha opening + Ajji voice-over over the scenes + Ajji-Partha ending, 9:16.
 
 ## Series settings (24 Dec, from the user)
 - Character consistency: same faces, clothes and hairstyles in every episode (always use the duo + partha refs).
