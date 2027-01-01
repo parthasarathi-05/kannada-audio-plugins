@@ -95,6 +95,8 @@ const pages = {
   save_eu: save('📌 ಸೇವ್ ಮಾಡಿ · ಉಪವಾಸ ಮಾಡೋರಿಗೆ ಶೇರ್ ಮಾಡಿ 🙏'),
   hook_shani2: hook('ರಾಜನಿಗೂ ಶನಿ ಕಾಟ! 👑', 'ಶನಿ ಮಹಾತ್ಮೆ · ಭಾಗ 2'),
   save_shani: save('📌 ಸೇವ್ ಮಾಡಿ · ಶನಿವಾರ ಮಕ್ಕಳಿಗೆ ಈ ಕಥೆ ಹೇಳಿ 🪔'),
+  hook_sh3: hook('ರಾಜ ಗಾಣದ ಮನೆಯಲ್ಲಿ! 🪔', 'ಶನಿ ಮಹಾತ್ಮೆ · ಭಾಗ 3'),
+  save_sh3: save('📌 ಸೇವ್ ಮಾಡಿ · ಶನಿವಾರ ಮಕ್ಕಳಿಗೆ ಈ ಕಥೆ ಹೇಳಿ 🪔'),
   hook_koli: hook('ಭಾನುವಾರದ ಬಾಡೂಟ! 🍗', 'Sunday special: country chicken curry + ragi mudde'),
   save_koli: save('📌 ಸೇವ್ ಮಾಡಿ · ಈ ಭಾನುವಾರ ಮಾಡಿ 😋'),
   hook_chir: hook('ಪುಟ್ಟ ಚಿರಸ್ವಿಗೆ ನಿಮ್ಮ ಸಹಾಯ ಬೇಕು 🙏', 'Baby Chirasvi needs your help'),
