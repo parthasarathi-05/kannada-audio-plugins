@@ -24,7 +24,7 @@
   "concept": "A calm, detailed, real-looking village recipe: every step of donne biryani shown clearly, with quantities.",
   "setting": "A real old village kitchen near Malavalli, Mandya: mud firewood stove, soot-darkened clay pots, black grinding stone, steel and brass vessels, wooden plank, side window with morning light; no idols, pictures or writing.",
   "look": "Real documentary footage, as if filmed by hand on a good camera in a real Karnataka village kitchen: true colours, natural imperfect daylight and firelight, real textures (soot-darkened clay pots, rough grinding stone, raw and cooked chicken with real meat texture, real rice grains, real steam and wood smoke), slight natural handheld movement, shallow depth of field; never CGI, never glossy, never cartoon, never 3D animation; vertical 9:16, bottom fifth kept simple for titles.",
-  "continuity": "Same kitchen, same clay pot, same hands with green glass and gold bangles and maroon saree edge in every shot. No people's faces."
+  "continuity": "Same kitchen, same clay pot, same two hands (right hand working, left hand holding the vessel) with green glass and gold bangles and maroon saree edge in every shot. No people's faces."
  },
  "storyboard": [
   {
@@ -33,7 +33,7 @@
    "end_ms": 5000,
    "intention": "Detailed recipe step.",
    "framing": "Vertical real documentary close-up: a soot-darkened clay pot on a mud firewood stove; two spoons of ghee and a little oil melting, then bay leaf, cinnamon and cloves added and sizzling",
-   "action": "The hands spoon in the ghee and drop in the whole spices. Only the real weathered hands of an elderly Indian village woman with green glass and gold bangles and a maroon saree edge are seen; no faces, no child. The grandmother narrates off-screen in her low, soft elderly female voice; never a man's voice.",
+   "action": "Her right hand spoon in the ghee and drop in the whole spices. The real weathered hands of one elderly Indian village woman with green glass and gold bangles: her RIGHT hand does the cooking work while her LEFT hand only holds the vessel steady (the pot, bowl or basin rim); exactly these two hands, never a third or extra hand; no faces, no child. The grandmother narrates off-screen in her low, soft elderly female voice; never a man's voice.",
    "camera_movement": "Slow handheld push-in.",
    "lighting": "Warm flickering firelight from the firewood stove mixed with soft window daylight, real smoke and steam.",
    "reference_ids": [],
@@ -46,7 +46,7 @@
    "end_ms": 10000,
    "intention": "Detailed recipe step.",
    "framing": "Vertical real documentary close-up: thin onion slices in the clay pot frying in ghee until deep golden brown and crisp at the edges (clearly brown, not white)",
-   "action": "The hands stir the onions with a wooden ladle until golden brown. Only the real weathered hands of an elderly Indian village woman with green glass and gold bangles and a maroon saree edge are seen; no faces, no child. The grandmother narrates off-screen in her low, soft elderly female voice; never a man's voice.",
+   "action": "Her right hand stir the onions with a wooden ladle until golden brown. The real weathered hands of one elderly Indian village woman with green glass and gold bangles: her RIGHT hand does the cooking work while her LEFT hand only holds the vessel steady (the pot, bowl or basin rim); exactly these two hands, never a third or extra hand; no faces, no child. The grandmother narrates off-screen in her low, soft elderly female voice; never a man's voice.",
    "camera_movement": "Slow handheld push-in.",
    "lighting": "Warm flickering firelight from the firewood stove mixed with soft window daylight, real smoke and steam.",
    "reference_ids": [],
@@ -59,10 +59,12 @@
    "end_ms": 15000,
    "intention": "Detailed recipe step.",
    "framing": "Vertical real documentary close-up: the green-coated raw marinated chicken pieces on the bone (curd and green masala, irregular real cut pieces, never round balls, never fried) tipped from the steel bowl onto the brown onions in the clay pot, simmering in a thick green gravy",
-   "action": "The hands stir the chicken and masala together and let it simmer. Only the real weathered hands of an elderly Indian village woman with green glass and gold bangles and a maroon saree edge are seen; no faces, no child. The grandmother narrates off-screen in her low, soft elderly female voice; never a man's voice.",
+   "action": "Her right hand stir the chicken and masala together and let it simmer. The real weathered hands of one elderly Indian village woman with green glass and gold bangles: her RIGHT hand does the cooking work while her LEFT hand only holds the vessel steady (the pot, bowl or basin rim); exactly these two hands, never a third or extra hand; no faces, no child. The grandmother narrates off-screen in her low, soft elderly female voice; never a man's voice.",
    "camera_movement": "Slow handheld push-in.",
    "lighting": "Warm flickering firelight from the firewood stove mixed with soft window daylight, real smoke and steam.",
-   "reference_ids": [],
+   "reference_ids": [
+    "chicken_photo"
+   ],
    "dialogue": "ಉಳಿದ ಮಸಾಲೆ, ಕೋಳಿ ಹಾಕಿ, ಹತ್ತು ನಿಮಿಷ ಬೇಯಿಸು.",
    "transition": "cut"
   }
@@ -81,6 +83,20 @@
     "kind": "canva_asset",
     "asset_id": "MAHcOmtCGwg"
    }
+  },
+  {
+   "id": "chicken_photo",
+   "role": "product",
+   "subject_kind": "real",
+   "description": "Real photo of fresh raw chicken curry cut with skin removed: pale pink drumsticks, thighs and breast pieces on the bone, moist real meat texture.",
+   "preserve_details": [
+    "Pale natural pink raw meat with real texture and bone",
+    "Irregular curry-cut pieces and drumsticks, never round balls"
+   ],
+   "source": {
+    "kind": "canva_asset",
+    "asset_id": "MAHffSLA7nU"
+   }
   }
  ],
  "audio": {
@@ -92,13 +108,15 @@
   "ambience": "Real kitchen sounds: crackling firewood, sizzling ghee, stone grinding, water pouring, ladle on clay, morning birds outside; no whoosh."
  },
  "constraints": [
-  "No faces and no child in this clip; only the elderly woman's hands.",
+  "No faces and no child in this clip; only the elderly woman's two hands: right hand works, left hand holds the vessel; never extra hands.",
   "No lemon, no ginger, no green gram anywhere, not even in background bowls.",
   "Nobody eats on camera.",
+  "When holding a hot clay pot on the stove, her left hand holds its rim with a folded cotton cloth.",
   "Only the grandmother speaks, off-screen; never an adult male voice.",
   "Speech must be the exact Kannada lines, clear and conversational; each line spoken entirely within its own shot.",
   "No captions, subtitles, titles, signs, logos or lettering anywhere.",
-  "Everything looks like real filmed footage: no CGI shine, no cartoon, no 3D animation look."
+  "Everything looks like real filmed footage: no CGI shine, no cartoon, no 3D animation look.",
+  "Food must look exactly as real as in the reference photos: same natural colours and textures. No egg, no lemon or lime anywhere."
  ],
  "assumptions": [
   "Home-style donne biryani for about four people: half a kilo of chicken and two cups of rice; made without ginger or lemon."

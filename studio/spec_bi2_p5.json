@@ -24,7 +24,7 @@
   "concept": "A calm, detailed, real-looking village recipe: every step of donne biryani shown clearly, with quantities.",
   "setting": "A real old village kitchen near Malavalli, Mandya: mud firewood stove, soot-darkened clay pots, black grinding stone, steel and brass vessels, wooden plank, side window with morning light; no idols, pictures or writing.",
   "look": "Real documentary footage, as if filmed by hand on a good camera in a real Karnataka village kitchen: true colours, natural imperfect daylight and firelight, real textures (soot-darkened clay pots, rough grinding stone, raw and cooked chicken with real meat texture, real rice grains, real steam and wood smoke), slight natural handheld movement, shallow depth of field; never CGI, never glossy, never cartoon, never 3D animation; vertical 9:16, bottom fifth kept simple for titles.",
-  "continuity": "Same kitchen, same clay pot, same hands with green glass and gold bangles and maroon saree edge in every shot. No people's faces."
+  "continuity": "Same kitchen, same clay pot, same two hands (right hand working, left hand holding the vessel) with green glass and gold bangles and maroon saree edge in every shot. No people's faces."
  },
  "storyboard": [
   {
@@ -32,11 +32,13 @@
    "start_ms": 0,
    "end_ms": 5000,
    "intention": "Detailed recipe step.",
-   "framing": "Vertical real documentary close-up: the clay lid lifted off the finished green donne biryani, thick real steam, fluffy separate short grains and tender chicken",
-   "action": "The hands lift the lid and gently fluff the rice from the side with a ladle. Only the real weathered hands of an elderly Indian village woman with green glass and gold bangles and a maroon saree edge are seen; no faces, no child. The grandmother narrates off-screen in her low, soft elderly female voice; never a man's voice.",
+   "framing": "Vertical real documentary close-up: the clay lid lifted off the finished donne biryani in the clay pot: olive-green separate short rice grains and soft cooked chicken on the bone exactly like the reference photo, thick real steam",
+   "action": "Her right hand lift the lid and gently fluff the rice from the side with a ladle. The real weathered hands of one elderly Indian village woman with green glass and gold bangles: her RIGHT hand does the cooking work while her LEFT hand only holds the vessel steady (the pot, bowl or basin rim); exactly these two hands, never a third or extra hand; no faces, no child. The grandmother narrates off-screen in her low, soft elderly female voice; never a man's voice.",
    "camera_movement": "Slow handheld push-in.",
    "lighting": "Soft natural morning daylight from a side window, real steam, true colours.",
-   "reference_ids": [],
+   "reference_ids": [
+    "biryani_photo"
+   ],
    "dialogue": "ಹತ್ತು ನಿಮಿಷ ಬಿಟ್ಟು ಮುಚ್ಚಳ ತೆಗಿ, ಘಮಘಮ ಬಿರಿಯಾನಿ ರೆಡಿ!",
    "transition": "cut"
   },
@@ -45,11 +47,13 @@
    "start_ms": 5000,
    "end_ms": 10000,
    "intention": "Detailed recipe step.",
-   "framing": "Vertical real documentary close-up: two areca-leaf cups (donne) filled with green biryani and a chicken piece each, a small steel bowl of onion curd raita beside them on a wooden plank",
-   "action": "The hands set the second leaf cup beside the first and place the raita bowl. Only the real weathered hands of an elderly Indian village woman with green glass and gold bangles and a maroon saree edge are seen; no faces, no child. The grandmother narrates off-screen in her low, soft elderly female voice; never a man's voice.",
+   "framing": "Vertical real documentary close-up: two deep round areca-leaf bowls (donne) of olive-green biryani exactly like the reference photo, each with a soft cooked chicken drumstick, a star anise and a few mint leaves; a small steel bowl of onion curd raita beside them on a wooden plank",
+   "action": "Her right hand set the second leaf cup beside the first and place the raita bowl. The real weathered hands of one elderly Indian village woman with green glass and gold bangles: her RIGHT hand does the cooking work while her LEFT hand only holds the vessel steady (the pot, bowl or basin rim); exactly these two hands, never a third or extra hand; no faces, no child. The grandmother narrates off-screen in her low, soft elderly female voice; never a man's voice.",
    "camera_movement": "Slow handheld push-in.",
    "lighting": "Soft natural morning daylight from a side window, real steam, true colours.",
-   "reference_ids": [],
+   "reference_ids": [
+    "biryani_photo"
+   ],
    "dialogue": "ಅಡಿಕೆ ಎಲೆ ದೊನ್ನೆಲಿ, ಈರುಳ್ಳಿ ಮೊಸರು ಬಜ್ಜಿ ಜೊತೆ ಬಡಿಸು.",
    "transition": "cut"
   }
@@ -68,6 +72,21 @@
     "kind": "canva_asset",
     "asset_id": "MAHcOmtCGwg"
    }
+  },
+  {
+   "id": "biryani_photo",
+   "role": "product",
+   "subject_kind": "real",
+   "description": "Real photo of finished donne biryani: short-grain jeerige sanna rice tinted olive green from the mint-coriander masala, soft cooked chicken drumstick and pieces, a star anise, a few mint leaves, in an areca-leaf bowl.",
+   "preserve_details": [
+    "Olive-green separate short rice grains with real texture",
+    "Soft pale golden cooked chicken on the bone",
+    "Areca-leaf bowl; mint leaves; matte natural colours"
+   ],
+   "source": {
+    "kind": "canva_asset",
+    "asset_id": "MAHffdrE56E"
+   }
   }
  ],
  "audio": {
@@ -79,13 +98,15 @@
   "ambience": "Real kitchen sounds: crackling firewood, sizzling ghee, stone grinding, water pouring, ladle on clay, morning birds outside; no whoosh."
  },
  "constraints": [
-  "No faces and no child in this clip; only the elderly woman's hands.",
+  "No faces and no child in this clip; only the elderly woman's two hands: right hand works, left hand holds the vessel; never extra hands.",
   "No lemon, no ginger, no green gram anywhere, not even in background bowls.",
   "Nobody eats on camera.",
+  "When holding a hot clay pot on the stove, her left hand holds its rim with a folded cotton cloth.",
   "Only the grandmother speaks, off-screen; never an adult male voice.",
   "Speech must be the exact Kannada lines, clear and conversational; each line spoken entirely within its own shot.",
   "No captions, subtitles, titles, signs, logos or lettering anywhere.",
-  "Everything looks like real filmed footage: no CGI shine, no cartoon, no 3D animation look."
+  "Everything looks like real filmed footage: no CGI shine, no cartoon, no 3D animation look.",
+  "Food must look exactly as real as in the reference photos: same natural colours and textures. No egg, no lemon or lime anywhere."
  ],
  "assumptions": [
   "Home-style donne biryani for about four people: half a kilo of chicken and two cups of rice; made without ginger or lemon."
