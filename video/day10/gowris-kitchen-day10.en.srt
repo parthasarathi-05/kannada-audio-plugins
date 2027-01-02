@@ -1,63 +1,67 @@
 1
-00:00:00,200 --> 00:00:02,900
-Ajji, which story will you tell today?
+00:00:00,150 --> 00:00:02,450
+Do you know who got the first pair of sandals?
 
 2
-00:00:03,000 --> 00:00:05,880
-Today, a story of true friendship, dear!
+00:00:02,580 --> 00:00:05,280
+Ajji, which story will you tell today?
 
 3
-00:00:06,260 --> 00:00:07,900
-Then start, Ajji!
+00:00:05,380 --> 00:00:08,260
+Today, a story of true friendship, dear!
 
 4
-00:00:07,950 --> 00:00:12,350
-In our village there were two friends, Ranga and Seena.
+00:00:08,640 --> 00:00:10,280
+Then start, Ajji!
 
 5
-00:00:12,600 --> 00:00:16,730
-One day Seena's sandal broke and a thorn pricked his foot.
+00:00:10,320 --> 00:00:14,720
+In our village there were two friends, Ranga and Seena.
 
 6
-00:00:16,960 --> 00:00:20,220
-Oh no! What happened then, Ajji?
+00:00:14,970 --> 00:00:19,100
+One day Seena's sandal broke and a thorn pricked his foot.
 
 7
-00:00:20,390 --> 00:00:24,820
-Ranga gave his sandals to Seena and walked barefoot.
+00:00:19,330 --> 00:00:22,590
+Oh no! What happened then, Ajji?
 
 8
-00:00:25,050 --> 00:00:29,350
-When Seena asked 'Doesn't it hurt you?', Ranga laughed.
+00:00:22,760 --> 00:00:27,190
+Ranga gave his sandals to Seena and walked barefoot.
 
 9
-00:00:29,600 --> 00:00:33,650
-He said: your pain is my pain!
+00:00:27,420 --> 00:00:31,720
+When Seena asked 'Doesn't it hurt you?', Ranga laughed.
 
 10
-00:00:33,640 --> 00:00:38,240
-Years passed. Seena grew up and opened a sandal shop.
+00:00:31,970 --> 00:00:36,020
+He said: your pain is my pain!
 
 11
-00:00:38,490 --> 00:00:42,260
-Do you know who got the first pair? Ranga!
+00:00:36,010 --> 00:00:40,610
+Years passed. Seena grew up and opened a sandal shop.
 
 12
-00:00:42,490 --> 00:00:46,570
-Ajji, I'll be like that for my friend too!
+00:00:40,860 --> 00:00:44,630
+Do you know who got the first pair? Ranga!
 
 13
-00:00:46,730 --> 00:00:50,490
-The one who holds your hand in hard times is a true friend, dear.
+00:00:44,860 --> 00:00:48,940
+Ajji, I'll be like that for my friend too!
 
 14
-00:00:50,730 --> 00:00:54,630
-Kids, share this story with your best friend!
+00:00:49,110 --> 00:00:52,870
+The one who holds your hand in hard times is a true friend, dear.
 
 15
-00:00:54,870 --> 00:00:57,250
-If you liked it, follow our page!
+00:00:53,110 --> 00:00:57,010
+Kids, share this story with your best friend!
 
 16
-00:00:57,400 --> 00:00:59,700
+00:00:57,250 --> 00:00:59,630
+If you liked it, follow our page!
+
+17
+00:00:59,780 --> 00:01:02,080
 Like, share, subscribe!
