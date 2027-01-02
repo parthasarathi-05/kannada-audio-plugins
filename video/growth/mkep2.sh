@@ -7,12 +7,12 @@
 V=/home/user/kannada-audio-plugins/video; S=/home/user/kannada-audio-plugins/studio; D=$V/$1; P=gowris-kitchen-$1
 cd $D || exit 1
 cp -n $V/opening/op1.mp4 $V/ending/end1.mp4 . 2>/dev/null; mkdir -p titles; cp -n $V/day01/titles/end.png titles/ 2>/dev/null
-rm -rf subs; NOOP=$NOOP python3 - "$PARTS" "$PRE" <<'PY'
+rm -rf subs; NOOP=$NOOP OPMAX=$OPMAX ENDMAX=$ENDMAX python3 - "$PARTS" "$PRE" <<'PY'
 import json,sys,subprocess,os
 parts=['op1']+sys.argv[1].split()+['end1']
 dur=lambda f:float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f+'.mp4']))
 pre=[[sys.argv[2],[[0,min(5.0,dur(sys.argv[2]))]],1]] if sys.argv[2] else []
-E=pre+([] if os.environ.get('NOOP') else [["op1",[[0,min(8.0,dur("op1"))]],1]])+[[p,[[0,min(15.04,dur(p))]],1] for p in parts[1:-1]]+[["end1",[[0,min(13.5,dur("end1"))]],1]]
+E=pre+([] if os.environ.get('NOOP') else [["op1",[[0,min(float(os.environ.get("OPMAX",8.0)),dur("op1"))]],1]])+[[p,[[0,min(15.04,dur(p))]],1] for p in parts[1:-1]]+[["end1",[[0,min(float(os.environ.get("ENDMAX",13.5)),dur("end1"))]],1]]
 O={};t=0
 for i,e in enumerate(E):
     O[e[0]]=round(t,2);t+=e[1][0][1]-0.25

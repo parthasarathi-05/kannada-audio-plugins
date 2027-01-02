@@ -1,0 +1,93 @@
+{
+ "schema_version": 1,
+ "blueprint": {
+  "id": "generic",
+  "selection_reason": "Natural documentary-style village cooking reel with off-screen Kannada narration; no named template fits."
+ },
+ "brief": {
+  "objective": "Sunday special donne biryani, detailed step by step, cooked village style on a firewood stove in a clay pot: serving",
+  "audience": "Kannada-speaking families from Mandya and Mysuru on Instagram and YouTube.",
+  "placement": "Instagram Reels and YouTube Shorts, vertical, sound on.",
+  "subject": "Real-looking close-ups of a village grandmother's hands cooking chicken donne biryani in a Karnataka village kitchen near Malavalli, Mandya.",
+  "verified_claims": [
+   "Donne biryani is a Karnataka (Bengaluru) style biryani made with short-grain jeerige sanna (seeraga samba) rice and a ground green masala of mint, coriander and green chillies, served in a leaf cup (donne); no ginger or lemon here."
+  ],
+  "call_to_action": "Like, share and subscribe, spoken by Partha."
+ },
+ "output": {
+  "engine": "h3max",
+  "aspect_ratio": "9:16",
+  "duration_seconds": 10,
+  "resolution": "768p"
+ },
+ "visual_direction": {
+  "concept": "A calm, detailed, real-looking village recipe: every step of donne biryani shown clearly, with quantities.",
+  "setting": "A real old village kitchen near Malavalli, Mandya: mud firewood stove, soot-darkened clay pots, black grinding stone, steel and brass vessels, wooden plank, side window with morning light; no idols, pictures or writing.",
+  "look": "Real documentary footage, as if filmed by hand on a good camera in a real Karnataka village kitchen: true colours, natural imperfect daylight and firelight, real textures (soot-darkened clay pots, rough grinding stone, raw and cooked chicken with real meat texture, real rice grains, real steam and wood smoke), slight natural handheld movement, shallow depth of field; never CGI, never glossy, never cartoon, never 3D animation; vertical 9:16, bottom fifth kept simple for titles.",
+  "continuity": "Same kitchen, same clay pot, same hands with green glass and gold bangles and maroon saree edge in every shot. No people's faces."
+ },
+ "storyboard": [
+  {
+   "id": "a",
+   "start_ms": 0,
+   "end_ms": 5000,
+   "intention": "Detailed recipe step.",
+   "framing": "Vertical real documentary close-up: the clay lid lifted off the finished green donne biryani, thick real steam, fluffy separate short grains and tender chicken",
+   "action": "The hands lift the lid and gently fluff the rice from the side with a ladle. Only the real weathered hands of an elderly Indian village woman with green glass and gold bangles and a maroon saree edge are seen; no faces, no child. The grandmother narrates off-screen in her low, soft elderly female voice; never a man's voice.",
+   "camera_movement": "Slow handheld push-in.",
+   "lighting": "Soft natural morning daylight from a side window, real steam, true colours.",
+   "reference_ids": [],
+   "dialogue": "ಹತ್ತು ನಿಮಿಷ ಬಿಟ್ಟು ಮುಚ್ಚಳ ತೆಗಿ, ಘಮಘಮ ಬಿರಿಯಾನಿ ರೆಡಿ!",
+   "transition": "cut"
+  },
+  {
+   "id": "b",
+   "start_ms": 5000,
+   "end_ms": 10000,
+   "intention": "Detailed recipe step.",
+   "framing": "Vertical real documentary close-up: two areca-leaf cups (donne) filled with green biryani and a chicken piece each, a small steel bowl of onion curd raita beside them on a wooden plank",
+   "action": "The hands set the second leaf cup beside the first and place the raita bowl. Only the real weathered hands of an elderly Indian village woman with green glass and gold bangles and a maroon saree edge are seen; no faces, no child. The grandmother narrates off-screen in her low, soft elderly female voice; never a man's voice.",
+   "camera_movement": "Slow handheld push-in.",
+   "lighting": "Soft natural morning daylight from a side window, real steam, true colours.",
+   "reference_ids": [],
+   "dialogue": "ಅಡಿಕೆ ಎಲೆ ದೊನ್ನೆಲಿ, ಈರುಳ್ಳಿ ಮೊಸರು ಬಜ್ಜಿ ಜೊತೆ ಬಡಿಸು.",
+   "transition": "cut"
+  }
+ ],
+ "reference_images": [
+  {
+   "id": "duo",
+   "role": "presenter",
+   "subject_kind": "fictional",
+   "description": "The narrator grandmother Gowri Ajji; she is heard only as the off-screen voice and is never shown in this clip, only her hands.",
+   "preserve_details": [
+    "Maroon saree edge, green glass and gold bangles on her hands",
+    "Elderly warm female voice"
+   ],
+   "source": {
+    "kind": "canva_asset",
+    "asset_id": "MAHcOmtCGwg"
+   }
+  }
+ ],
+ "audio": {
+  "mode": "on-camera",
+  "language": "Kannada",
+  "accent": "Pure native Kannada of Mandya and Mysuru villages; no Hindi or North Indian accent at all",
+  "voice_direction": "Only one voice in this clip: Ajji, a natural, affectionate 70-year-old village grandmother, warm mature female voice, low and soft, never squeaky, never a man. She narrates every line off-screen, slowly and clearly, in unhurried Mandya Kannada.",
+  "music": "Warm, happy original Sunday music: soft flute and light percussion, kept low under speech; no singing.",
+  "ambience": "Real kitchen sounds: crackling firewood, sizzling ghee, stone grinding, water pouring, ladle on clay, morning birds outside; no whoosh."
+ },
+ "constraints": [
+  "No faces and no child in this clip; only the elderly woman's hands.",
+  "No lemon, no ginger, no green gram anywhere, not even in background bowls.",
+  "Nobody eats on camera.",
+  "Only the grandmother speaks, off-screen; never an adult male voice.",
+  "Speech must be the exact Kannada lines, clear and conversational; each line spoken entirely within its own shot.",
+  "No captions, subtitles, titles, signs, logos or lettering anywhere.",
+  "Everything looks like real filmed footage: no CGI shine, no cartoon, no 3D animation look."
+ ],
+ "assumptions": [
+  "Home-style donne biryani for about four people: half a kilo of chicken and two cups of rice; made without ginger or lemon."
+ ]
+}
