@@ -105,6 +105,8 @@ const pages = {
   save_vm: save('📌 ಸೇವ್ ಮಾಡಿ · ಭಾನುವಾರದ ಊಟಕ್ಕೆ 🍃'),
   hook_fr: hook('ಮೊದಲ ಜೋಡಿ ಚಪ್ಪಲಿ ಯಾರಿಗೆ? 🤔', 'ನಿಜವಾದ ಗೆಳೆಯ · ಸ್ನೇಹದ ಕಥೆ 🤝'),
   save_fr: save('📌 ಸೇವ್ ಮಾಡಿ · ಬೆಸ್ಟ್ ಫ್ರೆಂಡ್‌ಗೆ ಶೇರ್ ಮಾಡಿ 🤝'),
+  hook_en: hook('ಬೋಂಡಾ ಹೊಟ್ಟೆ ಒಳಗೆ ಏನಾಗುತ್ತೆ? 😱', 'ಅಜ್ಜಿ ಹೇಳಿದ ಎಣ್ಣೆ ತಿಂಡಿ ಸತ್ಯ'),
+  save_en: save('📌 ಸೇವ್ ಮಾಡಿ · ಮಕ್ಕಳಿಗೆ ತೋರಿಸಿ 🥗'),
   hook_koli: hook('ಭಾನುವಾರದ ಬಾಡೂಟ! 🍗', 'Sunday special: country chicken curry + ragi mudde'),
   save_koli: save('📌 ಸೇವ್ ಮಾಡಿ · ಈ ಭಾನುವಾರ ಮಾಡಿ 😋'),
   hook_chir: hook('ಪುಟ್ಟ ಚಿರಸ್ವಿಗೆ ನಿಮ್ಮ ಸಹಾಯ ಬೇಕು 🙏', 'Baby Chirasvi needs your help'),
