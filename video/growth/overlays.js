@@ -99,6 +99,8 @@ const pages = {
   save_sh3: save('📌 ಸೇವ್ ಮಾಡಿ · ಶನಿವಾರ ಮಕ್ಕಳಿಗೆ ಈ ಕಥೆ ಹೇಳಿ 🪔'),
   hook_av: hook('10 ನಿಮಿಷದ ತಿಂಡಿ! ⏰', 'ಶನಿವಾರದ ಅವಸರಕ್ಕೆ · ಅವಲಕ್ಕಿ ಒಗ್ಗರಣೆ'),
   save_av: save('📌 ಸೇವ್ ಮಾಡಿ · ಅವಸರದ ಬೆಳಿಗ್ಗೆಗೆ ⏰'),
+  hook_ig: hook('ಅಜ್ಜಿ ಕಾಲದಲ್ಲಿ Instagram ಇತ್ತಾ? 😂', 'ಅಜ್ಜಿ–ಪಾರ್ಥ ಕಾಮಿಡಿ'),
+  save_ig: save('📌 ಸೇವ್ ಮಾಡಿ · ಅಜ್ಜಿಗೆ ಶೇರ್ ಮಾಡಿ 😄'),
   hook_koli: hook('ಭಾನುವಾರದ ಬಾಡೂಟ! 🍗', 'Sunday special: country chicken curry + ragi mudde'),
   save_koli: save('📌 ಸೇವ್ ಮಾಡಿ · ಈ ಭಾನುವಾರ ಮಾಡಿ 😋'),
   hook_chir: hook('ಪುಟ್ಟ ಚಿರಸ್ವಿಗೆ ನಿಮ್ಮ ಸಹಾಯ ಬೇಕು 🙏', 'Baby Chirasvi needs your help'),
