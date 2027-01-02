@@ -109,6 +109,8 @@ const pages = {
   save_en: save('📌 ಸೇವ್ ಮಾಡಿ · ಮಕ್ಕಳಿಗೆ ತೋರಿಸಿ 🥗'),
   hook_mv: hook('KRS ಗೇಟ್ ತಾನೇ ತೆಗೆಯುತ್ತಾ?! 😲', 'ವಿಶ್ವೇಶ್ವರಯ್ಯನವರ ಜಾಣತನ'),
   save_mv: save('📌 ಸೇವ್ ಮಾಡಿ · ಮಕ್ಕಳಿಗೆ ತೋರಿಸಿ 🏗️'),
+  hook_bi: hook('ಭಾನುವಾರ ಸ್ಪೆಷಲ್ ದೊನ್ನೆ ಬಿರಿಯಾನಿ! 🍗', 'ಸೌದೆ ಒಲೆ · ಮಣ್ಣಿನ ಪಾತ್ರೆ'),
+  save_bi: save('📌 ಸೇವ್ ಮಾಡಿ · ಭಾನುವಾರ ಮಾಡಿ ನೋಡಿ 🍚'),
   hook_koli: hook('ಭಾನುವಾರದ ಬಾಡೂಟ! 🍗', 'Sunday special: country chicken curry + ragi mudde'),
   save_koli: save('📌 ಸೇವ್ ಮಾಡಿ · ಈ ಭಾನುವಾರ ಮಾಡಿ 😋'),
   hook_chir: hook('ಪುಟ್ಟ ಚಿರಸ್ವಿಗೆ ನಿಮ್ಮ ಸಹಾಯ ಬೇಕು 🙏', 'Baby Chirasvi needs your help'),

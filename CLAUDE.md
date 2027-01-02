@@ -32,6 +32,7 @@ Gowri Ajji and her grandson Partha (about 5). **Always reply to the user in Kann
 - User declined the OpenAI key; "Canva voice is fine". Don't ask for that credential again.
 
 ## Natural food + natural voice (30 Dec, user: "Make food natural and apply to upcoming videos voice also")
+- (2 Jan, user: "Make them all as natural not like animated video" → "Only cooking time not partha and ajji" → "Like chicken, cooking ingredients, vessels, hands"): in cooking shots the chicken/meat, ingredients, vessels and Ajji's hands are photorealistic and natural; Ajji and Partha themselves stay 3D cartoon.
 - Food B-roll: photorealistic, natural-looking real food (true colours, real texture, real steam, natural daylight, real steel/clay vessels, home kitchen), not cartoon or glossy CGI. Characters stay 3D cartoon.
 - Recipes follow the user's reference video step by step (e.g. kobbari: reference VID_20261229 from @mandya_stylehub, our own visuals).
 - Cooking (30 Dec, user: "ಅಜ್ಜಿ ಸೌದೆ ಒಲೆ ಮತ್ತೆ ಮಣ್ಣಿನ ಪಾತ್ರೆಲಿ ಅಡುಗೆ ಮಾಡಲಿ, ಸ್ವಲ್ಪ ನ್ಯಾಚುರಲ್ ಆಗಿ"): Ajji cooks old village style: firewood stove (ಸೌದೆ ಒಲೆ), clay pots (ಮಣ್ಣಿನ ಪಾತ್ರೆ), grinding stone (ರುಬ್ಬೋ ಕಲ್ಲು), no gas stove, mixer or non-stick. Real hands of an elderly woman with green glass + gold bangles and a maroon saree edge.

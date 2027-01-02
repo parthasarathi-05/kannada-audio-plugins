@@ -1,0 +1,123 @@
+{
+ "schema_version": 1,
+ "blueprint": {
+  "id": "generic",
+  "selection_reason": "Animated grandmother-grandson cooking reel with on-camera Kannada dialogue and natural food close-ups; no named template fits."
+ },
+ "brief": {
+  "objective": "Sunday special: Gowri Ajji makes Karnataka-style chicken donne biryani in a clay pot on a firewood stove for a Sunday morning treat: masala, rice and marinade",
+  "audience": "Kannada-speaking families from Mandya and Mysuru on Instagram and YouTube.",
+  "placement": "Instagram Reels and YouTube Shorts, vertical, sound on.",
+  "subject": "Fictional cartoon characters Gowri Ajji and her grandson Partha at their village home near Malavalli, Mandya; cooking close-ups show real, natural food cooked on a firewood stove in clay pots.",
+  "verified_claims": [
+   "Donne biryani is a Karnataka (Bengaluru) style biryani made with short-grain jeerige sanna (seeraga samba) rice and a ground green masala of mint, coriander and green chillies, served in a leaf cup (donne); no ginger or lemon here."
+  ],
+  "call_to_action": "Like, share and subscribe, spoken by Partha."
+ },
+ "output": {
+  "engine": "h3max",
+  "aspect_ratio": "9:16",
+  "duration_seconds": 15,
+  "resolution": "768p"
+ },
+ "visual_direction": {
+  "concept": "A happy Sunday morning: Ajji makes a fragrant green donne biryani, old village style, and serves it in areca-leaf cups.",
+  "setting": "Old village house near Malavalli, Mandya on a Sunday morning: storage room with blue wooden door, clay pots shelf and sunlit window for the two-shots; a mud firewood stove with a clay pot, a grinding stone and steel bowls only in the food close-ups; no idols, pictures or writing.",
+  "look": "Characters in soft rounded 3D animated storybook style matching the references; food close-ups photorealistic, natural texture and steam, steel and clay vessels; vertical 9:16, bottom fifth kept simple for titles.",
+  "continuity": "Exactly one Ajji and exactly one Partha in every people shot, never duplicated. Ajji: maroon saree, green blouse, silver bun, red kumkum, gold bangles, bare eyes, no spectacles. Partha: LIGHT BLUE half-sleeve shirt, navy shorts."
+ },
+ "storyboard": [
+  {
+   "id": "a",
+   "start_ms": 0,
+   "end_ms": 5000,
+   "intention": "Cooking step.",
+   "framing": "Vertical photorealistic macro close-up of real food: on a black village grinding stone, fresh mint leaves, coriander leaves, green chillies, peeled garlic, cinnamon and cloves being ground into a bright green paste",
+   "action": "The hands roll the grinding stone and the green masala turns smooth. Only Ajji's real elderly hands with green glass and gold bangles and a maroon saree edge are seen; no faces, no boy. The grandmother narrates off-screen in her low elderly female voice.",
+   "camera_movement": "Slow macro push-in.",
+   "lighting": "Natural morning daylight through a window, real steam, true colours.",
+   "reference_ids": [],
+   "dialogue": "ಪುದೀನ, ಕೊತ್ತಂಬರಿ, ಹಸಿಮೆಣಸು, ಬೆಳ್ಳುಳ್ಳಿ ರುಬ್ಬಿ ಹಸಿರು ಮಸಾಲೆ ಮಾಡ್ಬೇಕು.",
+   "transition": "cut"
+  },
+  {
+   "id": "b",
+   "start_ms": 5000,
+   "end_ms": 10000,
+   "intention": "Cooking step.",
+   "framing": "Vertical photorealistic macro close-up of real food: small short-grain jeerige sanna rice being rinsed in a steel bowl of water, the water turning milky",
+   "action": "The hands rinse the rice gently and drain the water. Only Ajji's real elderly hands with green glass and gold bangles and a maroon saree edge are seen; no faces, no boy. The grandmother narrates off-screen in her low elderly female voice.",
+   "camera_movement": "Slow macro push-in.",
+   "lighting": "Natural morning daylight through a window, real steam, true colours.",
+   "reference_ids": [],
+   "dialogue": "ಜೀರಿಗೆ ಸಣ್ಣ ಅಕ್ಕಿನ ತೊಳೆದು, ಸ್ವಲ್ಪ ಹೊತ್ತು ನೆನೆಸಿಡು.",
+   "transition": "cut"
+  },
+  {
+   "id": "c",
+   "start_ms": 10000,
+   "end_ms": 15000,
+   "intention": "Cooking step.",
+   "framing": "Vertical photorealistic macro close-up of real food: chicken pieces in a steel bowl with thick curd, turmeric, salt and the green masala",
+   "action": "The hands mix the chicken with the curd and masala until coated. Only Ajji's real elderly hands with green glass and gold bangles and a maroon saree edge are seen; no faces, no boy. The grandmother narrates off-screen in her low elderly female voice.",
+   "camera_movement": "Slow macro push-in.",
+   "lighting": "Natural morning daylight through a window, real steam, true colours.",
+   "reference_ids": [],
+   "dialogue": "ಕೋಳಿಗೆ ಮೊಸರು, ಅರಿಶಿನ, ಉಪ್ಪು, ಮಸಾಲೆ ಹಚ್ಚಿ ನೆನೆಯಲಿ.",
+   "transition": "cut"
+  }
+ ],
+ "reference_images": [
+  {
+   "id": "duo",
+   "role": "presenter",
+   "subject_kind": "fictional",
+   "description": "Cartoon reference of Gowri Ajji and little Partha.",
+   "preserve_details": [
+    "Gowri Ajji: silver hair bun, red kumkum dot, maroon saree with green blouse, gold bangles, kind round face, no spectacles, exactly as in this image",
+    "Partha: light blue half-sleeve shirt, navy shorts",
+    "Soft rounded 3D animated storybook style"
+   ],
+   "source": {
+    "kind": "canva_asset",
+    "asset_id": "MAHcOmtCGwg"
+   }
+  },
+  {
+   "id": "partha",
+   "role": "detail",
+   "subject_kind": "fictional",
+   "description": "Face reference for little Partha, about five years old.",
+   "preserve_details": [
+    "Short black hair, round cheerful face, big dark eyes",
+    "LIGHT BLUE half-sleeve shirt and navy shorts, never yellow"
+   ],
+   "source": {
+    "kind": "canva_asset",
+    "asset_id": "MAHcOv8ohoY"
+   }
+  }
+ ],
+ "audio": {
+  "mode": "on-camera",
+  "language": "Kannada",
+  "accent": "Pure native Kannada of Mandya and Mysuru villages; no Hindi or North Indian accent at all",
+  "voice_direction": "Only two voices. Ajji: natural, affectionate 70-year-old grandmother, warm mature female voice, low and soft, never squeaky. Partha: natural five-year-old boy, clear, not shrill. Unhurried Mandya Kannada. Ajji narrates off-screen in all three shots.",
+  "music": "Warm, happy original Sunday music: soft flute and light percussion, kept low under speech; no singing.",
+  "ambience": "Crackling firewood, gentle sizzle and stirring in the clay pot, grinding stone scrape, morning birds outside; no whoosh."
+ },
+ "constraints": [
+  "Ajji never wears spectacles, glasses, frames or lenses in any frame; her face is bare exactly as in the reference image.",
+  "Only ONE boy exists: Partha appears exactly once, always to the right of Ajji; never a second boy, twin or copy. Exactly one Ajji.",
+  "No stove, fire or flame in any shot with Partha; the stove appears only in the food close-ups with Ajji's hands.",
+  "No lemon, no ginger, no green gram anywhere, not even in background bowls.",
+  "Nobody eats on camera; food is only cooked, served and packed.",
+  "Only the grandmother and the boy speak. Grandmother low, soft and elderly; boy a natural five-year-old.",
+  "Speech must be the exact Kannada lines, clear and conversational; each line spoken entirely within its own shot.",
+  "No captions, subtitles, titles, signs, logos or lettering anywhere.",
+  "Chicken is only handled by Ajji's hands; Partha never touches raw meat, fire or hot vessels."
+ ],
+ "assumptions": [
+  "Donne biryani made the usual Karnataka home way, without ginger or lemon; visuals are original."
+ ]
+}
